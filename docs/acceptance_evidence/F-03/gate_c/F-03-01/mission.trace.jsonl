@@ -1,0 +1,15 @@
+{"ts": "2026-06-25T17:33:25.286522+00:00", "t": "session_start", "session_id": "8b62ecbf-9d80-4a0a-b97d-951c418289f7", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "open_loop"}
+{"ts": "2026-06-25T17:33:25.433485+00:00", "t": "phase_change", "step": 6, "from": "takeoff", "to": "patrol"}
+{"ts": "2026-06-25T17:33:26.565968+00:00", "t": "tick", "step": 50, "phase": "patrol", "coverage": 0.91, "identified": "2/2", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-06-25T17:33:27.985505+00:00", "t": "tick", "step": 100, "phase": "patrol", "coverage": 0.91, "identified": "2/2", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-06-25T17:33:29.202942+00:00", "t": "tick", "step": 150, "phase": "patrol", "coverage": 1.0, "identified": "2/2", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-06-25T17:33:30.587167+00:00", "t": "tick", "step": 200, "phase": "patrol", "coverage": 1.0, "identified": "2/2", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-06-25T17:33:31.825726+00:00", "t": "tick", "step": 250, "phase": "rtb", "coverage": 1.0, "identified": "2/2", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-06-25T17:33:31.825726+00:00", "t": "phase_change", "step": 250, "from": "patrol", "to": "rtb"}
+{"ts": "2026-06-25T17:33:31.825726+00:00", "t": "objectives_met", "step": 250, "coverage": 1.0, "identified": "2/2"}
+{"ts": "2026-06-25T17:33:31.848847+00:00", "t": "phase_change", "step": 251, "from": "rtb", "to": "complete"}
+{"ts": "2026-06-25T17:33:31.848847+00:00", "t": "mission_complete", "step": 251, "rtb_progress": 1.0, "success": true}
+{"ts": "2026-06-25T17:33:32.968155+00:00", "t": "tick", "step": 300, "phase": "complete", "coverage": 1.0, "identified": "2/2", "objectives_met": true, "mission_complete": true, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-06-25T17:33:34.093792+00:00", "t": "tick", "step": 350, "phase": "complete", "coverage": 1.0, "identified": "2/2", "objectives_met": true, "mission_complete": true, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-06-25T17:33:35.250488+00:00", "t": "tick", "step": 400, "phase": "complete", "coverage": 1.0, "identified": "2/2", "objectives_met": true, "mission_complete": true, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-06-25T17:33:35.251485+00:00", "t": "session_end", "session_id": "8b62ecbf-9d80-4a0a-b97d-951c418289f7", "step_count": 400, "status": "running"}

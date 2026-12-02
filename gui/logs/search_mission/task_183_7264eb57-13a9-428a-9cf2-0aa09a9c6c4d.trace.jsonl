@@ -1,0 +1,22 @@
+{"ts": "2026-10-24T02:27:22.900355+00:00", "t": "session_start", "session_id": "7264eb57-13a9-428a-9cf2-0aa09a9c6c4d", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "software_closed"}
+{"ts": "2026-10-24T02:27:24.286693+00:00", "t": "phase_change", "step": 2, "from": "takeoff", "to": "patrol"}
+{"ts": "2026-10-24T02:27:51.723812+00:00", "t": "tick", "step": 50, "phase": "patrol", "coverage": 0.1675, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 12, "blue": 12}}
+{"ts": "2026-10-24T02:27:51.723812+00:00", "t": "adaptation_tick", "step": 50, "decision_mode": "software_closed", "gap_ratio": 0.8325, "gap_cells": 333, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-10-24T02:28:19.856111+00:00", "t": "tick", "step": 100, "phase": "patrol", "coverage": 0.2175, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 12, "blue": 12}}
+{"ts": "2026-10-24T02:28:19.856111+00:00", "t": "adaptation_tick", "step": 100, "decision_mode": "software_closed", "gap_ratio": 0.7825, "gap_cells": 313, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-10-24T02:28:46.942328+00:00", "t": "tick", "step": 150, "phase": "patrol", "coverage": 0.25, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 12, "blue": 12}}
+{"ts": "2026-10-24T02:28:46.942328+00:00", "t": "adaptation_tick", "step": 150, "decision_mode": "software_closed", "gap_ratio": 0.75, "gap_cells": 300, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-10-24T02:29:13.985845+00:00", "t": "tick", "step": 200, "phase": "rtb", "coverage": 0.26, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0833, "alive": {"red": 12, "blue": 12}}
+{"ts": "2026-10-24T02:29:13.985845+00:00", "t": "adaptation_tick", "step": 200, "decision_mode": "software_closed", "gap_ratio": 0.74, "gap_cells": 296, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-10-24T02:29:13.985845+00:00", "t": "phase_change", "step": 200, "from": "patrol", "to": "rtb"}
+{"ts": "2026-10-24T02:29:38.372299+00:00", "t": "tick", "step": 250, "phase": "rtb", "coverage": 0.26, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0833, "alive": {"red": 12, "blue": 12}}
+{"ts": "2026-10-24T02:29:38.372299+00:00", "t": "adaptation_tick", "step": 250, "decision_mode": "software_closed", "gap_ratio": 0.74, "gap_cells": 296, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-10-24T02:30:02.453887+00:00", "t": "tick", "step": 300, "phase": "rtb", "coverage": 0.26, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0833, "alive": {"red": 12, "blue": 12}}
+{"ts": "2026-10-24T02:30:02.453887+00:00", "t": "adaptation_tick", "step": 300, "decision_mode": "software_closed", "gap_ratio": 0.74, "gap_cells": 296, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-10-24T02:30:28.615100+00:00", "t": "tick", "step": 350, "phase": "rtb", "coverage": 0.26, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0833, "alive": {"red": 12, "blue": 12}}
+{"ts": "2026-10-24T02:30:28.615100+00:00", "t": "adaptation_tick", "step": 350, "decision_mode": "software_closed", "gap_ratio": 0.74, "gap_cells": 296, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-10-24T02:30:55.049566+00:00", "t": "tick", "step": 400, "phase": "rtb", "coverage": 0.26, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.4167, "alive": {"red": 12, "blue": 12}}
+{"ts": "2026-10-24T02:30:55.049566+00:00", "t": "adaptation_tick", "step": 400, "decision_mode": "software_closed", "gap_ratio": 0.74, "gap_cells": 296, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-10-24T02:31:12.832965+00:00", "t": "phase_change", "step": 433, "from": "rtb", "to": "complete"}
+{"ts": "2026-10-24T02:31:12.832965+00:00", "t": "mission_complete", "step": 433, "rtb_progress": 1.0, "success": true}
+{"ts": "2026-10-24T02:31:25.591317+00:00", "t": "session_end", "session_id": "7264eb57-13a9-428a-9cf2-0aa09a9c6c4d", "step_count": 433, "status": "running"}

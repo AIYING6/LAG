@@ -1,0 +1,100 @@
+{"ts": "2026-09-17T15:48:23.972372+00:00", "t": "session_start", "session_id": "1357626a-92a1-4de3-aecd-233c882ccda2", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "software_closed"}
+{"ts": "2026-09-17T15:48:24.069964+00:00", "t": "formation_split", "step": 1, "source": "red_a", "created": ["red_a", "red_b"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:24.163195+00:00", "t": "phase_change", "step": 2, "from": "takeoff", "to": "patrol"}
+{"ts": "2026-09-17T15:48:26.258608+00:00", "t": "formation_split", "step": 21, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:26.258608+00:00", "t": "adaptation_event", "step": 21, "metric": "formation_splits", "from": 1, "to": 2}
+{"ts": "2026-09-17T15:48:26.258608+00:00", "t": "adaptation_event", "step": 21, "metric": "adaptation_events", "from": 1, "to": 2}
+{"ts": "2026-09-17T15:48:28.377649+00:00", "t": "formation_split", "step": 41, "source": "red_b", "created": ["red_b", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:28.377649+00:00", "t": "adaptation_event", "step": 41, "metric": "formation_splits", "from": 2, "to": 3}
+{"ts": "2026-09-17T15:48:28.377649+00:00", "t": "adaptation_event", "step": 41, "metric": "adaptation_events", "from": 2, "to": 3}
+{"ts": "2026-09-17T15:48:29.336779+00:00", "t": "tick", "step": 50, "phase": "patrol", "coverage": 0.25, "identified": "3/3", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:48:29.336779+00:00", "t": "adaptation_tick", "step": 50, "decision_mode": "software_closed", "gap_ratio": 0.75, "gap_cells": 75, "formation_splits": 3, "formation_merges": 0, "adaptation_events": 3}
+{"ts": "2026-09-17T15:48:30.550254+00:00", "t": "formation_split", "step": 61, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:30.551255+00:00", "t": "adaptation_event", "step": 61, "metric": "formation_splits", "from": 3, "to": 4}
+{"ts": "2026-09-17T15:48:30.551255+00:00", "t": "adaptation_event", "step": 61, "metric": "adaptation_events", "from": 3, "to": 4}
+{"ts": "2026-09-17T15:48:32.705190+00:00", "t": "formation_split", "step": 81, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:32.705190+00:00", "t": "adaptation_event", "step": 81, "metric": "formation_splits", "from": 4, "to": 5}
+{"ts": "2026-09-17T15:48:32.705190+00:00", "t": "adaptation_event", "step": 81, "metric": "adaptation_events", "from": 4, "to": 5}
+{"ts": "2026-09-17T15:48:34.711808+00:00", "t": "tick", "step": 100, "phase": "patrol", "coverage": 0.4, "identified": "3/3", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:48:34.712633+00:00", "t": "adaptation_tick", "step": 100, "decision_mode": "software_closed", "gap_ratio": 0.6, "gap_cells": 60, "formation_splits": 5, "formation_merges": 0, "adaptation_events": 5}
+{"ts": "2026-09-17T15:48:34.847473+00:00", "t": "formation_split", "step": 101, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:34.847473+00:00", "t": "adaptation_event", "step": 101, "metric": "formation_splits", "from": 5, "to": 6}
+{"ts": "2026-09-17T15:48:34.847473+00:00", "t": "adaptation_event", "step": 101, "metric": "adaptation_events", "from": 5, "to": 6}
+{"ts": "2026-09-17T15:48:36.974526+00:00", "t": "formation_split", "step": 121, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:36.974526+00:00", "t": "adaptation_event", "step": 121, "metric": "formation_splits", "from": 6, "to": 7}
+{"ts": "2026-09-17T15:48:36.974526+00:00", "t": "adaptation_event", "step": 121, "metric": "adaptation_events", "from": 6, "to": 7}
+{"ts": "2026-09-17T15:48:39.139082+00:00", "t": "formation_split", "step": 141, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:39.139082+00:00", "t": "adaptation_event", "step": 141, "metric": "formation_splits", "from": 7, "to": 8}
+{"ts": "2026-09-17T15:48:39.139082+00:00", "t": "adaptation_event", "step": 141, "metric": "adaptation_events", "from": 7, "to": 8}
+{"ts": "2026-09-17T15:48:40.068017+00:00", "t": "tick", "step": 150, "phase": "patrol", "coverage": 0.52, "identified": "3/3", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:48:40.068017+00:00", "t": "adaptation_tick", "step": 150, "decision_mode": "software_closed", "gap_ratio": 0.48, "gap_cells": 48, "formation_splits": 8, "formation_merges": 0, "adaptation_events": 8}
+{"ts": "2026-09-17T15:48:41.310800+00:00", "t": "formation_split", "step": 161, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:41.310800+00:00", "t": "adaptation_event", "step": 161, "metric": "formation_splits", "from": 8, "to": 9}
+{"ts": "2026-09-17T15:48:41.310800+00:00", "t": "adaptation_event", "step": 161, "metric": "adaptation_events", "from": 8, "to": 9}
+{"ts": "2026-09-17T15:48:43.435045+00:00", "t": "formation_split", "step": 181, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:43.435045+00:00", "t": "adaptation_event", "step": 181, "metric": "formation_splits", "from": 9, "to": 10}
+{"ts": "2026-09-17T15:48:43.435045+00:00", "t": "adaptation_event", "step": 181, "metric": "adaptation_events", "from": 9, "to": 10}
+{"ts": "2026-09-17T15:48:45.439775+00:00", "t": "tick", "step": 200, "phase": "patrol", "coverage": 0.66, "identified": "3/3", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:48:45.439775+00:00", "t": "adaptation_tick", "step": 200, "decision_mode": "software_closed", "gap_ratio": 0.34, "gap_cells": 34, "formation_splits": 10, "formation_merges": 0, "adaptation_events": 10}
+{"ts": "2026-09-17T15:48:45.564058+00:00", "t": "formation_split", "step": 201, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:45.564058+00:00", "t": "adaptation_event", "step": 201, "metric": "formation_splits", "from": 10, "to": 11}
+{"ts": "2026-09-17T15:48:45.564058+00:00", "t": "adaptation_event", "step": 201, "metric": "adaptation_events", "from": 10, "to": 11}
+{"ts": "2026-09-17T15:48:47.772967+00:00", "t": "formation_split", "step": 221, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:47.772967+00:00", "t": "adaptation_event", "step": 221, "metric": "formation_splits", "from": 11, "to": 12}
+{"ts": "2026-09-17T15:48:47.772967+00:00", "t": "adaptation_event", "step": 221, "metric": "adaptation_events", "from": 11, "to": 12}
+{"ts": "2026-09-17T15:48:49.926975+00:00", "t": "formation_split", "step": 241, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:49.926975+00:00", "t": "adaptation_event", "step": 241, "metric": "formation_splits", "from": 12, "to": 13}
+{"ts": "2026-09-17T15:48:49.926975+00:00", "t": "adaptation_event", "step": 241, "metric": "adaptation_events", "from": 12, "to": 13}
+{"ts": "2026-09-17T15:48:50.884615+00:00", "t": "tick", "step": 250, "phase": "patrol", "coverage": 0.75, "identified": "3/3", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:48:50.884615+00:00", "t": "adaptation_tick", "step": 250, "decision_mode": "software_closed", "gap_ratio": 0.25, "gap_cells": 25, "formation_splits": 13, "formation_merges": 0, "adaptation_events": 13}
+{"ts": "2026-09-17T15:48:52.091378+00:00", "t": "formation_split", "step": 261, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:52.091378+00:00", "t": "adaptation_event", "step": 261, "metric": "formation_splits", "from": 13, "to": 14}
+{"ts": "2026-09-17T15:48:52.091378+00:00", "t": "adaptation_event", "step": 261, "metric": "adaptation_events", "from": 13, "to": 14}
+{"ts": "2026-09-17T15:48:54.212833+00:00", "t": "formation_split", "step": 281, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:54.212833+00:00", "t": "adaptation_event", "step": 281, "metric": "formation_splits", "from": 14, "to": 15}
+{"ts": "2026-09-17T15:48:54.212833+00:00", "t": "adaptation_event", "step": 281, "metric": "adaptation_events", "from": 14, "to": 15}
+{"ts": "2026-09-17T15:48:56.262547+00:00", "t": "tick", "step": 300, "phase": "patrol", "coverage": 0.79, "identified": "3/3", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:48:56.262547+00:00", "t": "adaptation_tick", "step": 300, "decision_mode": "software_closed", "gap_ratio": 0.21, "gap_cells": 21, "formation_splits": 15, "formation_merges": 0, "adaptation_events": 15}
+{"ts": "2026-09-17T15:48:56.376735+00:00", "t": "formation_split", "step": 301, "source": "red_b", "created": ["red_b", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:56.376735+00:00", "t": "adaptation_event", "step": 301, "metric": "formation_splits", "from": 15, "to": 16}
+{"ts": "2026-09-17T15:48:56.376735+00:00", "t": "adaptation_event", "step": 301, "metric": "adaptation_events", "from": 15, "to": 16}
+{"ts": "2026-09-17T15:48:57.426851+00:00", "t": "formation_split", "step": 311, "source": "red_a", "created": ["red_a", "red_d"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:57.426851+00:00", "t": "adaptation_event", "step": 311, "metric": "formation_splits", "from": 16, "to": 17}
+{"ts": "2026-09-17T15:48:57.426851+00:00", "t": "adaptation_event", "step": 311, "metric": "adaptation_events", "from": 16, "to": 17}
+{"ts": "2026-09-17T15:48:58.517660+00:00", "t": "formation_split", "step": 321, "source": "red_b", "created": ["red_b", "red_d"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:58.517660+00:00", "t": "adaptation_event", "step": 321, "metric": "formation_splits", "from": 17, "to": 18}
+{"ts": "2026-09-17T15:48:58.517660+00:00", "t": "adaptation_event", "step": 321, "metric": "adaptation_events", "from": 17, "to": 18}
+{"ts": "2026-09-17T15:48:59.590117+00:00", "t": "formation_split", "step": 331, "source": "red_a", "created": ["red_a", "red_d"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:48:59.590117+00:00", "t": "adaptation_event", "step": 331, "metric": "formation_splits", "from": 18, "to": 19}
+{"ts": "2026-09-17T15:48:59.590117+00:00", "t": "adaptation_event", "step": 331, "metric": "adaptation_events", "from": 18, "to": 19}
+{"ts": "2026-09-17T15:49:00.653693+00:00", "t": "formation_split", "step": 341, "source": "red_b", "created": ["red_b", "red_d"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:49:00.653693+00:00", "t": "adaptation_event", "step": 341, "metric": "formation_splits", "from": 19, "to": 20}
+{"ts": "2026-09-17T15:49:00.653693+00:00", "t": "adaptation_event", "step": 341, "metric": "adaptation_events", "from": 19, "to": 20}
+{"ts": "2026-09-17T15:49:01.633605+00:00", "t": "tick", "step": 350, "phase": "patrol", "coverage": 0.84, "identified": "3/3", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:01.633605+00:00", "t": "adaptation_tick", "step": 350, "decision_mode": "software_closed", "gap_ratio": 0.16, "gap_cells": 16, "formation_splits": 20, "formation_merges": 0, "adaptation_events": 20}
+{"ts": "2026-09-17T15:49:01.750537+00:00", "t": "formation_split", "step": 351, "source": "red_a", "created": ["red_a", "red_d"], "reason": "search_gap_large"}
+{"ts": "2026-09-17T15:49:01.750537+00:00", "t": "adaptation_event", "step": 351, "metric": "formation_splits", "from": 20, "to": 21}
+{"ts": "2026-09-17T15:49:01.750537+00:00", "t": "adaptation_event", "step": 351, "metric": "adaptation_events", "from": 20, "to": 21}
+{"ts": "2026-09-17T15:49:02.712583+00:00", "t": "phase_change", "step": 360, "from": "patrol", "to": "rtb"}
+{"ts": "2026-09-17T15:49:02.712583+00:00", "t": "objectives_met", "step": 360, "coverage": 0.85, "identified": "3/3"}
+{"ts": "2026-09-17T15:49:07.022643+00:00", "t": "tick", "step": 400, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.25, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:07.022643+00:00", "t": "adaptation_tick", "step": 400, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:12.416534+00:00", "t": "tick", "step": 450, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.75, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:12.416534+00:00", "t": "adaptation_tick", "step": 450, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:17.804901+00:00", "t": "tick", "step": 500, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.75, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:17.804901+00:00", "t": "adaptation_tick", "step": 500, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:23.202676+00:00", "t": "tick", "step": 550, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.75, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:23.202676+00:00", "t": "adaptation_tick", "step": 550, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:28.587451+00:00", "t": "tick", "step": 600, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.75, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:28.587451+00:00", "t": "adaptation_tick", "step": 600, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:34.016370+00:00", "t": "tick", "step": 650, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.75, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:34.016370+00:00", "t": "adaptation_tick", "step": 650, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:39.377985+00:00", "t": "tick", "step": 700, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.75, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:39.377985+00:00", "t": "adaptation_tick", "step": 700, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:44.723387+00:00", "t": "tick", "step": 750, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.75, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:44.723387+00:00", "t": "adaptation_tick", "step": 750, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:50.072934+00:00", "t": "tick", "step": 800, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.75, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:50.072934+00:00", "t": "adaptation_tick", "step": 800, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:55.433827+00:00", "t": "tick", "step": 850, "phase": "rtb", "coverage": 0.85, "identified": "3/3", "objectives_met": true, "mission_complete": false, "rtb_progress": 0.75, "alive": {"red": 4, "blue": 3}}
+{"ts": "2026-09-17T15:49:55.433827+00:00", "t": "adaptation_tick", "step": 850, "decision_mode": "software_closed", "gap_ratio": 0.15, "gap_cells": 15, "formation_splits": 21, "formation_merges": 0, "adaptation_events": 21}
+{"ts": "2026-09-17T15:49:56.894627+00:00", "t": "session_end", "session_id": "1357626a-92a1-4de3-aecd-233c882ccda2", "step_count": 863, "status": "running"}

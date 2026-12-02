@@ -1,0 +1,11 @@
+{"ts": "2026-08-16T14:08:12.946253+00:00", "t": "session_start", "session_id": "f4abfee0-153c-4141-a36e-c1a10e4342f3", "scenario": "5v5/NoWeapon/ClusterStrike_Closed", "preset": "track_strike", "decision_mode": "software_closed"}
+{"ts": "2026-08-16T14:08:14.902205+00:00", "t": "phase_change", "step": 18, "from": "patrol", "to": "detect"}
+{"ts": "2026-08-16T14:08:15.447004+00:00", "t": "adaptation_event", "step": 23, "metric": "adaptation_events", "from": 0, "to": 1}
+{"ts": "2026-08-16T14:08:15.447004+00:00", "t": "phase_change", "step": 23, "from": "detect", "to": "engage"}
+{"ts": "2026-08-16T14:08:18.204809+00:00", "t": "adaptation_event", "step": 43, "metric": "adaptation_events", "from": 1, "to": 2}
+{"ts": "2026-08-16T14:08:19.095706+00:00", "t": "tick", "step": 50, "phase": "engage", "coverage": 0.0, "identified": "2/1", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-08-16T14:08:19.095706+00:00", "t": "adaptation_tick", "step": 50, "decision_mode": "software_closed", "gap_ratio": 0.0, "gap_cells": 0, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 2}
+{"ts": "2026-08-16T14:08:20.957167+00:00", "t": "adaptation_event", "step": 63, "metric": "adaptation_events", "from": 2, "to": 3}
+{"ts": "2026-08-16T14:08:23.538715+00:00", "t": "agent_lost", "step": 81, "uid": "B0100", "side": "blue", "reason": "shotdown"}
+{"ts": "2026-08-16T14:08:23.860497+00:00", "t": "adaptation_event", "step": 83, "metric": "adaptation_events", "from": 3, "to": 4}
+{"ts": "2026-08-16T14:10:01.076814+00:00", "t": "session_end", "session_id": "f4abfee0-153c-4141-a36e-c1a10e4342f3", "step_count": 92, "status": "paused"}

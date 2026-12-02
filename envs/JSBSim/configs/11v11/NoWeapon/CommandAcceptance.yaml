@@ -1,0 +1,383 @@
+# 11v11 acceptance — CommandAcceptance.yaml (22 agents, multi-formation)
+task: multiplecombat
+sim_freq: 60
+agent_interaction_steps: 12
+enable_sensor_system: true
+enable_communication: true
+enable_situation_awareness: true
+enable_formation_system: true
+enable_command_decision: true
+command_decision_interval: 1.0
+engagement_rule: WEAPONS_FREE
+enable_auto_command_execution: true
+enable_action_blender: false
+command_execution_interval: 1.0
+enable_task_plan_output: true
+auto_reposition_enabled: true
+command_tracking_mode: preset_route
+enable_path_planning: true
+path_planning_mode: direct
+command_path_planning_linkage: true
+enable_cluster_snapshot: true
+flight_mode: rule_only
+detection_min_range_m: 10000.0
+max_air_tracks: 10
+position_error_horizontal_m: 1.0
+position_error_vertical_m: 0.5
+velocity_error_mps: 0.5
+enable_measurement_noise: true
+formation_target_spacing_m: 900.0
+formation_spacing_tolerance_m: 400.0
+formation_heading_tolerance_deg: 45.0
+enable_formation_split_merge: true
+formations:
+  red_a:
+    leader: A0100
+    wingmen:
+    - A0200
+    - A0300
+    - A0400
+    formation_type: line_astern
+    spacing: 900
+  red_b:
+    leader: A0500
+    wingmen:
+    - A0600
+    - A0700
+    - A0800
+    formation_type: wedge
+    spacing: 900
+  red_c:
+    leader: A0900
+    wingmen:
+    - A1000
+    - A1100
+    formation_type: echelon
+    spacing: 900
+  blue_a:
+    leader: B0100
+    wingmen:
+    - B0200
+    - B0300
+    - B0400
+    formation_type: line_astern
+    spacing: 900
+  blue_b:
+    leader: B0500
+    wingmen:
+    - B0600
+    - B0700
+    - B0800
+    formation_type: wedge
+    spacing: 900
+  blue_c:
+    leader: B0900
+    wingmen:
+    - B1000
+    - B1100
+    formation_type: line_abreast
+    spacing: 900
+max_steps: 1000
+altitude_limit: 2500
+acceleration_limit_x: 10.0
+acceleration_limit_y: 10.0
+acceleration_limit_z: 10.0
+aircraft_configs:
+  A0100:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: leader
+    formation_id: red_a
+    init_state:
+      ic_long_gc_deg: 120.0
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A0200:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: red_a
+    init_state:
+      ic_long_gc_deg: 120.01
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A0300:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: red_a
+    init_state:
+      ic_long_gc_deg: 120.02
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A0400:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: red_a
+    init_state:
+      ic_long_gc_deg: 120.03
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A0500:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: leader
+    formation_id: red_b
+    init_state:
+      ic_long_gc_deg: 120.05
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A0600:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: red_b
+    init_state:
+      ic_long_gc_deg: 120.06
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A0700:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: red_b
+    init_state:
+      ic_long_gc_deg: 120.07
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A0800:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: red_b
+    init_state:
+      ic_long_gc_deg: 120.08
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A0900:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: leader
+    formation_id: red_c
+    init_state:
+      ic_long_gc_deg: 120.1
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A1000:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: red_c
+    init_state:
+      ic_long_gc_deg: 120.11
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  A1100:
+    color: Red
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: red_c
+    init_state:
+      ic_long_gc_deg: 120.11999999999999
+      ic_lat_geod_deg: 60.0
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 0.0
+      ic_u_fps: 800.0
+  B0100:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: leader
+    formation_id: blue_a
+    init_state:
+      ic_long_gc_deg: 120.0
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B0200:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: blue_a
+    init_state:
+      ic_long_gc_deg: 120.01
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B0300:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: blue_a
+    init_state:
+      ic_long_gc_deg: 120.02
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B0400:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: blue_a
+    init_state:
+      ic_long_gc_deg: 120.03
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B0500:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: leader
+    formation_id: blue_b
+    init_state:
+      ic_long_gc_deg: 120.05
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B0600:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: blue_b
+    init_state:
+      ic_long_gc_deg: 120.06
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B0700:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: blue_b
+    init_state:
+      ic_long_gc_deg: 120.07
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B0800:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: blue_b
+    init_state:
+      ic_long_gc_deg: 120.08
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B0900:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: leader
+    formation_id: blue_c
+    init_state:
+      ic_long_gc_deg: 120.1
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B1000:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: blue_c
+    init_state:
+      ic_long_gc_deg: 120.11
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+  B1100:
+    color: Blue
+    model: f16
+    radar_enabled: true
+    radar_model: GENERIC
+    formation_role: wingman
+    formation_id: blue_c
+    init_state:
+      ic_long_gc_deg: 120.11999999999999
+      ic_lat_geod_deg: 60.12
+      ic_h_sl_ft: 20000
+      ic_psi_true_deg: 180.0
+      ic_u_fps: 800.0
+battle_field_center:
+- 120.0
+- 60.0
+- 0.0
+PostureReward_scale: 15.0
+PostureReward_potential: true
+PostureReward_orientation_version: v2
+PostureReward_range_version: v3
+AltitudeReward_safe_altitude: 4.0
+AltitudeReward_danger_altitude: 3.5
+AltitudeReward_Kv: 0.2
+RelativeAltitudeReward_KH: 1.0

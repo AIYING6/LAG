@@ -1,0 +1,166 @@
+# task config
+task: hierarchical_multiplecombat_shoot
+
+# simulation config
+sim_freq: 60
+agent_interaction_steps: 12 # step 0.2s
+
+# sensor + formation + command + coordination (CAC-aligned stack)
+enable_sensor_system: true
+enable_communication: true
+enable_situation_awareness: true
+enable_formation_system: true
+enable_command_decision: true
+command_decision_interval: 1.0
+engagement_rule: WEAPONS_FREE
+enable_auto_command_execution: true
+enable_action_blender: true
+command_execution_interval: 1.0
+action_high_level_weight: 0.4
+
+use_sensor_obs: true
+use_situation_obs: true
+use_formation_obs: true
+use_command_obs: true
+
+formation_target_spacing_m: 900.0
+formation_spacing_tolerance_m: 400.0
+formation_heading_tolerance_deg: 45.0
+
+formations: {
+  red_a: {
+    leader: A0100,
+    wingmen: [A0200, A0300],
+    formation_type: line_astern,
+    spacing: 900,
+  },
+  blue_a: {
+    leader: B0100,
+    wingmen: [B0200, B0300],
+    formation_type: line_astern,
+    spacing: 900,
+  }
+}
+
+# termination config
+max_steps: 1000
+altitude_limit: 2500
+acceleration_limit_x: 10.0
+acceleration_limit_y: 10.0
+acceleration_limit_z: 10.0
+
+max_attack_angle: 45
+max_attack_distance: 14000
+min_attack_interval: 125
+
+# aircraft config
+aircraft_configs: {
+  A0100: {
+    color: Red,
+    model: f16,
+    radar_enabled: true,
+    radar_model: GENERIC,
+    formation_role: leader,
+    formation_id: red_a,
+    init_state: {
+      ic_long_gc_deg: 120.0,
+      ic_lat_geod_deg: 60.0,
+      ic_h_sl_ft: 20000,
+      ic_psi_true_deg: 0.0,
+      ic_u_fps: 800.0,
+    },
+    missile: 2
+  },
+  A0200: {
+    color: Red,
+    model: f16,
+    radar_enabled: true,
+    radar_model: GENERIC,
+    formation_role: wingman,
+    formation_id: red_a,
+    init_state: {
+      ic_long_gc_deg: 120.01,
+      ic_lat_geod_deg: 60.0,
+      ic_h_sl_ft: 20000,
+      ic_psi_true_deg: 0.0,
+      ic_u_fps: 800.0,
+    },
+    missile: 2
+  },
+  A0300: {
+    color: Red,
+    model: f16,
+    radar_enabled: true,
+    radar_model: GENERIC,
+    formation_role: wingman,
+    formation_id: red_a,
+    init_state: {
+      ic_long_gc_deg: 120.02,
+      ic_lat_geod_deg: 60.0,
+      ic_h_sl_ft: 20000,
+      ic_psi_true_deg: 0.0,
+      ic_u_fps: 800.0,
+    },
+    missile: 2
+  },
+  B0100: {
+    color: Blue,
+    model: f16,
+    radar_enabled: true,
+    radar_model: GENERIC,
+    formation_role: leader,
+    formation_id: blue_a,
+    init_state: {
+      ic_h_sl_ft: 20000,
+      ic_long_gc_deg: 120.0,
+      ic_lat_geod_deg: 60.1,
+      ic_psi_true_deg: 180.0,
+      ic_u_fps: 800.0,
+    },
+    missile: 2
+  },
+  B0200: {
+    color: Blue,
+    model: f16,
+    radar_enabled: true,
+    radar_model: GENERIC,
+    formation_role: wingman,
+    formation_id: blue_a,
+    init_state: {
+      ic_h_sl_ft: 20000,
+      ic_long_gc_deg: 120.01,
+      ic_lat_geod_deg: 60.1,
+      ic_psi_true_deg: 180.0,
+      ic_u_fps: 800.0,
+    },
+    missile: 2
+  },
+  B0300: {
+    color: Blue,
+    model: f16,
+    radar_enabled: true,
+    radar_model: GENERIC,
+    formation_role: wingman,
+    formation_id: blue_a,
+    init_state: {
+      ic_h_sl_ft: 20000,
+      ic_long_gc_deg: 120.02,
+      ic_lat_geod_deg: 60.1,
+      ic_psi_true_deg: 180.0,
+      ic_u_fps: 800.0,
+    },
+    missile: 2
+  }
+}
+battle_field_center: [120.0, 60.0, 0.0]
+
+PostureReward_scale: 15.0
+PostureReward_potential: true
+PostureReward_orientation_version: v2
+PostureReward_range_version: v3
+
+AltitudeReward_safe_altitude: 4.0
+AltitudeReward_danger_altitude: 3.5
+AltitudeReward_Kv: 0.2
+
+RelativeAltitudeReward_KH: 1.0

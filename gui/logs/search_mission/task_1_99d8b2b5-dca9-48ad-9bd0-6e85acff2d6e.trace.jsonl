@@ -1,0 +1,2 @@
+{"ts": "2026-08-01T19:43:50.273722+00:00", "t": "session_start", "session_id": "99d8b2b5-dca9-48ad-9bd0-6e85acff2d6e", "scenario": "5v5/Combat/BilateralTrackStrike", "preset": "bilateral_track_strike", "decision_mode": "software_closed"}
+{"ts": "2026-08-01T19:44:47.415950+00:00", "t": "session_end", "session_id": "99d8b2b5-dca9-48ad-9bd0-6e85acff2d6e", "step_count": 18, "status": "running"}

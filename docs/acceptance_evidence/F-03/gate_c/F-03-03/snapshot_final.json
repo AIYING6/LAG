@@ -1,0 +1,5918 @@
+{
+  "schema_version": 1,
+  "step": 400,
+  "step_index": 400,
+  "sim_time": 80.0,
+  "scenario": "3v3/NoWeapon/ClusterSearchUAV",
+  "features_enabled": {
+    "sensor_system": true,
+    "sensor_fusion": true,
+    "communication": true,
+    "comm_mesh": true,
+    "comm_udp": false,
+    "situation_awareness": true,
+    "measurement_noise": false,
+    "formation_system": true,
+    "command_decision": true,
+    "task_plan_output": true,
+    "auto_command_execution": true,
+    "action_blender": false,
+    "path_planning": false,
+    "threat_assessment": false,
+    "battlefield_assessment": false,
+    "command_use_battlefield": false,
+    "effectiveness_eval": false,
+    "cluster_snapshot": true,
+    "cluster_control": true,
+    "fuel_termination": false
+  },
+  "cluster": {
+    "preset": "search",
+    "preset_display": "搜索",
+    "decision_mode": "human_in_loop",
+    "human_in_loop": true,
+    "phase": "complete",
+    "flight_mode": "rule_only",
+    "objectives_met": true,
+    "mission_complete": true
+  },
+  "agents": [
+    {
+      "uid": "A0100",
+      "color": "Red",
+      "alive": true,
+      "aircraft_type": "fixed_wing",
+      "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "formation_role": "FormationRole.LEADER",
+      "position": [
+        80.40677410089492,
+        -1573.5369909220396,
+        276.5811617531908
+      ],
+      "velocity": [
+        -13.800331509052619,
+        38.38439975704152,
+        -0.6139631803325392
+      ],
+      "geodetic": [
+        119.97180102098002,
+        60.000718663601866,
+        276.7752738973618
+      ],
+      "heading_deg": 109.92008538100076,
+      "assigned_task": "rtb",
+      "assigned_target_id": null,
+      "assigned_waypoint": null
+    },
+    {
+      "uid": "A0200",
+      "color": "Red",
+      "alive": true,
+      "aircraft_type": "rotary_wing",
+      "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "formation_role": "FormationRole.WINGMAN",
+      "position": [
+        130.26393102308242,
+        62.130629313858776,
+        64.9475620420826
+      ],
+      "velocity": [
+        31.68527340620522,
+        18.068313426125158,
+        -14.186565420546414
+      ],
+      "geodetic": [
+        120.00111348008667,
+        60.00116918945103,
+        64.94919299235642
+      ],
+      "heading_deg": 19.150712405765255,
+      "assigned_task": "rtb",
+      "assigned_target_id": null,
+      "assigned_waypoint": null
+    },
+    {
+      "uid": "A0300",
+      "color": "Red",
+      "alive": true,
+      "aircraft_type": "rotary_wing",
+      "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "formation_role": "FormationRole.WINGMAN",
+      "position": [
+        133.56819381358494,
+        345.09992387465354,
+        62.00985706700977
+      ],
+      "velocity": [
+        32.6897324147349,
+        16.30139426720537,
+        -14.230796978608687
+      ],
+      "geodetic": [
+        120.00618475004102,
+        60.001198707581615,
+        62.02056700359285
+      ],
+      "heading_deg": 15.954407949853053,
+      "assigned_task": "rtb",
+      "assigned_target_id": null,
+      "assigned_waypoint": null
+    },
+    {
+      "uid": "B0100",
+      "color": "Blue",
+      "alive": true,
+      "aircraft_type": "fixed_wing",
+      "formation_id": "blue_a",
+      "formation_role": "FormationRole.LEADER",
+      "position": [
+        1169.7433676767412,
+        292.89884323323764,
+        483.81926407775467
+      ],
+      "velocity": [
+        -45.562633163728925,
+        10.19349108265844,
+        -5.0655556116187705
+      ],
+      "geodetic": [
+        120.00525034939466,
+        60.0104983226816,
+        483.9331392646909
+      ],
+      "heading_deg": 168.0876446423786,
+      "assigned_task": "free",
+      "assigned_target_id": null,
+      "assigned_waypoint": null
+    },
+    {
+      "uid": "B0200",
+      "color": "Blue",
+      "alive": true,
+      "aircraft_type": "rotary_wing",
+      "formation_id": "blue_a",
+      "formation_role": "FormationRole.WINGMAN",
+      "position": [
+        3382.2265989589723,
+        3787.8587660733183,
+        312.6617545464885
+      ],
+      "velocity": [
+        -12.934275311053057,
+        11.871038713169597,
+        -8.57594078297331
+      ],
+      "geodetic": [
+        120.06794166384262,
+        60.030338730491515,
+        314.6796192644566
+      ],
+      "heading_deg": 124.98688053745445,
+      "assigned_task": "free",
+      "assigned_target_id": null,
+      "assigned_waypoint": null
+    }
+  ],
+  "execution_metrics": {
+    "by_leader": {
+      "A0100": {
+        "phase_index": 0,
+        "phase_elapsed_s": 0.3999999999999915,
+        "phase_remaining_s": 119.60000000000001,
+        "plan_progress": 0.0033333333333332624
+      },
+      "B0100": {
+        "phase_index": 0,
+        "phase_elapsed_s": 0.3999999999999915,
+        "phase_remaining_s": 119.60000000000001,
+        "plan_progress": 0.0033333333333332624
+      }
+    }
+  },
+  "cluster_metrics": {
+    "step": 400,
+    "sim_time": 80.0,
+    "plan_progress": 0.0,
+    "phase_remaining_s": 0.0,
+    "coverage": 1.0,
+    "coverage_threshold": 0.85,
+    "targets_tracked": 0,
+    "targets_identified": 2,
+    "targets_required": 2,
+    "gap_cells": 0,
+    "gap_ratio": 0.0,
+    "objectives_met": true,
+    "objectives_met_step": 250,
+    "mission_complete": true,
+    "mission_complete_step": 251,
+    "mission_success": true,
+    "replan_count": 12,
+    "adaptation_events": 12,
+    "formation_splits": 12,
+    "formation_merges": 0,
+    "rtb_progress": 0.0,
+    "pending_commands": 0
+  },
+  "engagement_rule": "WEAPONS_HOLD",
+  "comm_max_range_m": 200000.0,
+  "aircraft_catalog": {
+    "schema_version": 1,
+    "presets": {
+      "fixed_wing": {
+        "name": "固定翼飞机",
+        "aircraft_role": "manned_fighter",
+        "aircraft_type": "fixed_wing",
+        "jsbsim_model": "f16",
+        "hover_capable": false,
+        "max_speed": 544.0,
+        "max_altitude": 15240.0,
+        "radar_model": "GENERIC"
+      },
+      "rotary_wing": {
+        "name": "旋翼飞机",
+        "aircraft_role": "uav_rotary_wing",
+        "aircraft_type": "rotary_wing",
+        "jsbsim_model": "ah1s",
+        "hover_capable": true,
+        "max_speed": 80.0,
+        "max_altitude": 6400.0,
+        "radar_model": "GENERIC"
+      }
+    },
+    "models": {
+      "f16": {
+        "name": "有人战斗机 F-16",
+        "aircraft_role": "manned_fighter",
+        "aircraft_type": "fixed_wing",
+        "jsbsim_model": "f16",
+        "hover_capable": false,
+        "max_speed": 544.0,
+        "max_altitude": 15240.0,
+        "radar_model": "GENERIC"
+      },
+      "f15": {
+        "name": "有人战斗机 F-15",
+        "aircraft_role": "manned_fighter",
+        "aircraft_type": "fixed_wing",
+        "jsbsim_model": "f15",
+        "hover_capable": false,
+        "max_speed": 580.0,
+        "max_altitude": 18280.0,
+        "radar_model": "GENERIC"
+      },
+      "c172p": {
+        "name": "固定翼无人机 C-172",
+        "aircraft_role": "uav_fixed_wing",
+        "aircraft_type": "fixed_wing",
+        "jsbsim_model": "c172p",
+        "hover_capable": false,
+        "max_speed": 65.0,
+        "max_altitude": 4300.0,
+        "radar_model": "GENERIC"
+      },
+      "J3Cub": {
+        "name": "固定翼无人机 J-3 Cub",
+        "aircraft_role": "uav_fixed_wing",
+        "aircraft_type": "fixed_wing",
+        "jsbsim_model": "J3Cub",
+        "hover_capable": false,
+        "max_speed": 35.0,
+        "max_altitude": 3500.0,
+        "radar_model": "GENERIC"
+      },
+      "ah1s": {
+        "name": "旋翼无人机 AH-1S",
+        "aircraft_role": "uav_rotary_wing",
+        "aircraft_type": "rotary_wing",
+        "jsbsim_model": "ah1s",
+        "hover_capable": true,
+        "max_speed": 80.0,
+        "max_altitude": 6400.0,
+        "radar_model": "GENERIC"
+      }
+    },
+    "agents": {
+      "A0100": {
+        "aircraft_role": "uav_fixed_wing",
+        "aircraft_type": "fixed_wing",
+        "jsbsim_model": "c172p",
+        "name": "固定翼无人机 C-172",
+        "hover_capable": false,
+        "max_speed": 65.0,
+        "max_altitude": 4300.0
+      },
+      "A0200": {
+        "aircraft_role": "uav_rotary",
+        "aircraft_type": "rotary_wing",
+        "jsbsim_model": "ah1s",
+        "name": "旋翼无人机 AH-1S",
+        "hover_capable": true,
+        "max_speed": 80.0,
+        "max_altitude": 6400.0
+      },
+      "A0300": {
+        "aircraft_role": "uav_rotary",
+        "aircraft_type": "rotary_wing",
+        "jsbsim_model": "ah1s",
+        "name": "旋翼无人机 AH-1S",
+        "hover_capable": true,
+        "max_speed": 80.0,
+        "max_altitude": 6400.0
+      },
+      "B0100": {
+        "aircraft_role": "uav_fixed_wing",
+        "aircraft_type": "fixed_wing",
+        "jsbsim_model": "c172p",
+        "name": "固定翼无人机 C-172",
+        "hover_capable": false,
+        "max_speed": 65.0,
+        "max_altitude": 4300.0
+      },
+      "B0200": {
+        "aircraft_role": "uav_rotary",
+        "aircraft_type": "rotary_wing",
+        "jsbsim_model": "ah1s",
+        "name": "旋翼无人机 AH-1S",
+        "hover_capable": true,
+        "max_speed": 80.0,
+        "max_altitude": 6400.0
+      }
+    },
+    "types_in_scenario": [
+      "fixed_wing",
+      "rotary_wing"
+    ],
+    "roles_in_scenario": [
+      "uav_fixed_wing",
+      "uav_rotary"
+    ]
+  },
+  "sensors": {
+    "A0100": {
+      "has_radar": true,
+      "has_eo": true,
+      "detected_aircraft_uids": [],
+      "detected_missile_uids": [],
+      "shared_aircraft_uids": [
+        "B0100",
+        "B0200"
+      ],
+      "shared_missile_uids": [],
+      "detected_uids": [
+        "B0100",
+        "B0200"
+      ],
+      "radar": {
+        "mode": "ON",
+        "is_on": true,
+        "scan_azimuth_deg": 48.0,
+        "max_tracks": 10,
+        "contacts": [],
+        "tracked_uids": []
+      },
+      "perception_schema_version": 1,
+      "detection_range_m": 80000.0,
+      "detection_min_range_m": 10000.0,
+      "track_capacity": 10,
+      "active_air_tracks": 0,
+      "enable_measurement_noise": false,
+      "recognition_enabled": true,
+      "contacts": [],
+      "position_error_spec": {
+        "min": -1.0,
+        "max": 1.0,
+        "unit": "m"
+      },
+      "fine_position_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m"
+      },
+      "velocity_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m/s"
+      }
+    },
+    "A0200": {
+      "has_radar": true,
+      "has_eo": true,
+      "detected_aircraft_uids": [],
+      "detected_missile_uids": [],
+      "shared_aircraft_uids": [
+        "B0100",
+        "B0200"
+      ],
+      "shared_missile_uids": [],
+      "detected_uids": [
+        "B0100",
+        "B0200"
+      ],
+      "radar": {
+        "mode": "ON",
+        "is_on": true,
+        "scan_azimuth_deg": 48.0,
+        "max_tracks": 10,
+        "contacts": [],
+        "tracked_uids": [
+          "B0200"
+        ]
+      },
+      "perception_schema_version": 1,
+      "detection_range_m": 80000.0,
+      "detection_min_range_m": 10000.0,
+      "track_capacity": 10,
+      "active_air_tracks": 0,
+      "enable_measurement_noise": false,
+      "recognition_enabled": true,
+      "contacts": [],
+      "position_error_spec": {
+        "min": -1.0,
+        "max": 1.0,
+        "unit": "m"
+      },
+      "fine_position_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m"
+      },
+      "velocity_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m/s"
+      }
+    },
+    "A0300": {
+      "has_radar": true,
+      "has_eo": true,
+      "detected_aircraft_uids": [],
+      "detected_missile_uids": [],
+      "shared_aircraft_uids": [
+        "B0100",
+        "B0200"
+      ],
+      "shared_missile_uids": [],
+      "detected_uids": [
+        "B0100",
+        "B0200"
+      ],
+      "radar": {
+        "mode": "ON",
+        "is_on": true,
+        "scan_azimuth_deg": 48.0,
+        "max_tracks": 10,
+        "contacts": [],
+        "tracked_uids": [
+          "B0200"
+        ]
+      },
+      "perception_schema_version": 1,
+      "detection_range_m": 80000.0,
+      "detection_min_range_m": 10000.0,
+      "track_capacity": 10,
+      "active_air_tracks": 0,
+      "enable_measurement_noise": false,
+      "recognition_enabled": true,
+      "contacts": [],
+      "position_error_spec": {
+        "min": -1.0,
+        "max": 1.0,
+        "unit": "m"
+      },
+      "fine_position_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m"
+      },
+      "velocity_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m/s"
+      }
+    },
+    "B0100": {
+      "has_radar": true,
+      "has_eo": false,
+      "detected_aircraft_uids": [],
+      "detected_missile_uids": [],
+      "shared_aircraft_uids": [
+        "A0300",
+        "A0100",
+        "A0200"
+      ],
+      "shared_missile_uids": [],
+      "detected_uids": [
+        "A0100",
+        "A0200",
+        "A0300"
+      ],
+      "radar": {
+        "mode": "ON",
+        "is_on": true,
+        "scan_azimuth_deg": 48.0,
+        "max_tracks": 10,
+        "contacts": [],
+        "tracked_uids": [
+          "A0200",
+          "A0300"
+        ]
+      },
+      "perception_schema_version": 1,
+      "detection_range_m": 80000.0,
+      "detection_min_range_m": 10000.0,
+      "track_capacity": 10,
+      "active_air_tracks": 0,
+      "enable_measurement_noise": false,
+      "recognition_enabled": true,
+      "contacts": [],
+      "position_error_spec": {
+        "min": -1.0,
+        "max": 1.0,
+        "unit": "m"
+      },
+      "fine_position_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m"
+      },
+      "velocity_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m/s"
+      }
+    },
+    "B0200": {
+      "has_radar": true,
+      "has_eo": true,
+      "detected_aircraft_uids": [],
+      "detected_missile_uids": [],
+      "shared_aircraft_uids": [
+        "A0100",
+        "A0300",
+        "A0200"
+      ],
+      "shared_missile_uids": [],
+      "detected_uids": [
+        "A0100",
+        "A0200",
+        "A0300"
+      ],
+      "radar": {
+        "mode": "ON",
+        "is_on": true,
+        "scan_azimuth_deg": 48.0,
+        "max_tracks": 10,
+        "contacts": [],
+        "tracked_uids": []
+      },
+      "perception_schema_version": 1,
+      "detection_range_m": 80000.0,
+      "detection_min_range_m": 10000.0,
+      "track_capacity": 10,
+      "active_air_tracks": 0,
+      "enable_measurement_noise": false,
+      "recognition_enabled": true,
+      "contacts": [],
+      "position_error_spec": {
+        "min": -1.0,
+        "max": 1.0,
+        "unit": "m"
+      },
+      "fine_position_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m"
+      },
+      "velocity_error_spec": {
+        "min": -0.5,
+        "max": 0.5,
+        "unit": "m/s"
+      }
+    }
+  },
+  "situation": {
+    "A0100": {
+      "step": 400,
+      "local_aircraft_count": 0,
+      "local_missile_count": 0,
+      "shared_aircraft_count": 2,
+      "shared_missile_count": 0,
+      "known_enemy_aircraft": [
+        "B0100",
+        "B0200"
+      ],
+      "known_hostile_missiles": [],
+      "nearest_enemy_uid": "B0100",
+      "nearest_enemy_range_m": 2179.1323993859746,
+      "attack_window_open": true,
+      "threat_level": "high",
+      "threat_score": 0.7
+    },
+    "A0200": {
+      "step": 400,
+      "local_aircraft_count": 0,
+      "local_missile_count": 0,
+      "shared_aircraft_count": 2,
+      "shared_missile_count": 0,
+      "known_enemy_aircraft": [
+        "B0100",
+        "B0200"
+      ],
+      "known_hostile_missiles": [],
+      "nearest_enemy_uid": "B0100",
+      "nearest_enemy_range_m": 1157.8398092379548,
+      "attack_window_open": true,
+      "threat_level": "high",
+      "threat_score": 0.7
+    },
+    "A0300": {
+      "step": 400,
+      "local_aircraft_count": 0,
+      "local_missile_count": 0,
+      "shared_aircraft_count": 2,
+      "shared_missile_count": 0,
+      "known_enemy_aircraft": [
+        "B0100",
+        "B0200"
+      ],
+      "known_hostile_missiles": [],
+      "nearest_enemy_uid": "B0100",
+      "nearest_enemy_range_m": 1133.5855083549413,
+      "attack_window_open": true,
+      "threat_level": "high",
+      "threat_score": 0.7
+    },
+    "B0100": {
+      "step": 400,
+      "local_aircraft_count": 0,
+      "local_missile_count": 0,
+      "shared_aircraft_count": 3,
+      "shared_missile_count": 0,
+      "known_enemy_aircraft": [
+        "A0100",
+        "A0200",
+        "A0300"
+      ],
+      "known_hostile_missiles": [],
+      "nearest_enemy_uid": "A0100",
+      "nearest_enemy_range_m": 1275.273482262338,
+      "attack_window_open": true,
+      "threat_level": "high",
+      "threat_score": 0.7
+    },
+    "B0200": {
+      "step": 400,
+      "local_aircraft_count": 0,
+      "local_missile_count": 0,
+      "shared_aircraft_count": 3,
+      "shared_missile_count": 0,
+      "known_enemy_aircraft": [
+        "A0100",
+        "A0200",
+        "A0300"
+      ],
+      "known_hostile_missiles": [],
+      "nearest_enemy_uid": "A0100",
+      "nearest_enemy_range_m": 5011.435139026222,
+      "attack_window_open": true,
+      "threat_level": "high",
+      "threat_score": 0.7
+    }
+  },
+  "unified_picture": {
+    "A0100": {
+      "step": 400,
+      "schema_version": 1,
+      "tracks": [
+        {
+          "track_id": "B0100",
+          "target_uid": "B0100",
+          "contact_type": "aircraft",
+          "position": [
+            1178.8578563665133,
+            290.86076120452776,
+            484.827840161107
+          ],
+          "velocity": [
+            -45.71710706334764,
+            9.470364149224286,
+            -5.072882391695667
+          ],
+          "quality": "RELIABLE",
+          "confidence": 0.9500000000000001,
+          "sources": [
+            "RADAR",
+            "DATALINK"
+          ],
+          "last_updated": 80.0000000000006,
+          "is_hostile": true,
+          "classification": "FIGHTER"
+        },
+        {
+          "track_id": "B0200",
+          "target_uid": "B0200",
+          "contact_type": "aircraft",
+          "position": [
+            3384.8103909453775,
+            3785.4840811178055,
+            314.3792303342114
+          ],
+          "velocity": [
+            -13.133327484111604,
+            11.511224120245643,
+            -8.35287340502067
+          ],
+          "quality": "RELIABLE",
+          "confidence": 0.9500000000000001,
+          "sources": [
+            "DATALINK",
+            "RADAR"
+          ],
+          "last_updated": 80.0000000000006,
+          "is_hostile": true,
+          "classification": "HELICOPTER"
+        }
+      ],
+      "track_count": 2,
+      "reliable_track_count": 2,
+      "threat_summary": {
+        "threat_level": "high",
+        "aircraft_count": 2,
+        "missile_count": 0,
+        "attack_window_open": true
+      },
+      "nearest_threat": {
+        "target_uid": "B0100",
+        "range_m": 2179.1323993859746
+      },
+      "situation": {
+        "step": 400,
+        "local_aircraft_count": 0,
+        "local_missile_count": 0,
+        "shared_aircraft_count": 2,
+        "shared_missile_count": 0,
+        "known_enemy_aircraft": [
+          "B0100",
+          "B0200"
+        ],
+        "known_hostile_missiles": [],
+        "nearest_enemy_uid": "B0100",
+        "nearest_enemy_range_m": 2179.1323993859746,
+        "attack_window_open": true,
+        "threat_level": "high",
+        "threat_score": 0.7
+      }
+    },
+    "A0200": {
+      "step": 400,
+      "schema_version": 1,
+      "tracks": [
+        {
+          "track_id": "B0100",
+          "target_uid": "B0100",
+          "contact_type": "aircraft",
+          "position": [
+            1178.8578563671574,
+            290.8607612060159,
+            484.8278401608684
+          ],
+          "velocity": [
+            -45.71710706317987,
+            9.470364149610454,
+            -5.072882391758176
+          ],
+          "quality": "RELIABLE",
+          "confidence": 0.9500000000000001,
+          "sources": [
+            "DATALINK",
+            "RADAR"
+          ],
+          "last_updated": 80.0000000000006,
+          "is_hostile": true,
+          "classification": "FIGHTER"
+        },
+        {
+          "track_id": "B0200",
+          "target_uid": "B0200",
+          "contact_type": "aircraft",
+          "position": [
+            3384.811862928077,
+            3785.486028211251,
+            314.3773858121511
+          ],
+          "velocity": [
+            -13.1315259133733,
+            11.513663762752106,
+            -8.355156265737612
+          ],
+          "quality": "RELIABLE",
+          "confidence": 0.9500000000000001,
+          "sources": [
+            "DATALINK",
+            "RADAR"
+          ],
+          "last_updated": 80.0000000000006,
+          "is_hostile": true,
+          "classification": "HELICOPTER"
+        }
+      ],
+      "track_count": 2,
+      "reliable_track_count": 2,
+      "threat_summary": {
+        "threat_level": "high",
+        "aircraft_count": 2,
+        "missile_count": 0,
+        "attack_window_open": true
+      },
+      "nearest_threat": {
+        "target_uid": "B0100",
+        "range_m": 1157.8398092379548
+      },
+      "situation": {
+        "step": 400,
+        "local_aircraft_count": 0,
+        "local_missile_count": 0,
+        "shared_aircraft_count": 2,
+        "shared_missile_count": 0,
+        "known_enemy_aircraft": [
+          "B0100",
+          "B0200"
+        ],
+        "known_hostile_missiles": [],
+        "nearest_enemy_uid": "B0100",
+        "nearest_enemy_range_m": 1157.8398092379548,
+        "attack_window_open": true,
+        "threat_level": "high",
+        "threat_score": 0.7
+      }
+    },
+    "A0300": {
+      "step": 400,
+      "schema_version": 1,
+      "tracks": [
+        {
+          "track_id": "B0100",
+          "target_uid": "B0100",
+          "contact_type": "aircraft",
+          "position": [
+            1178.8578563671574,
+            290.8607612060159,
+            484.8278401608684
+          ],
+          "velocity": [
+            -45.71710706317987,
+            9.470364149610454,
+            -5.072882391758176
+          ],
+          "quality": "RELIABLE",
+          "confidence": 0.9500000000000001,
+          "sources": [
+            "DATALINK",
+            "RADAR"
+          ],
+          "last_updated": 80.0000000000006,
+          "is_hostile": true,
+          "classification": "FIGHTER"
+        },
+        {
+          "track_id": "B0200",
+          "target_uid": "B0200",
+          "contact_type": "aircraft",
+          "position": [
+            3384.811862928077,
+            3785.486028211251,
+            314.3773858121511
+          ],
+          "velocity": [
+            -13.1315259133733,
+            11.513663762752106,
+            -8.355156265737612
+          ],
+          "quality": "RELIABLE",
+          "confidence": 0.9500000000000001,
+          "sources": [
+            "RADAR",
+            "DATALINK"
+          ],
+          "last_updated": 80.0000000000006,
+          "is_hostile": true,
+          "classification": "HELICOPTER"
+        }
+      ],
+      "track_count": 2,
+      "reliable_track_count": 2,
+      "threat_summary": {
+        "threat_level": "high",
+        "aircraft_count": 2,
+        "missile_count": 0,
+        "attack_window_open": true
+      },
+      "nearest_threat": {
+        "target_uid": "B0100",
+        "range_m": 1133.5855083549413
+      },
+      "situation": {
+        "step": 400,
+        "local_aircraft_count": 0,
+        "local_missile_count": 0,
+        "shared_aircraft_count": 2,
+        "shared_missile_count": 0,
+        "known_enemy_aircraft": [
+          "B0100",
+          "B0200"
+        ],
+        "known_hostile_missiles": [],
+        "nearest_enemy_uid": "B0100",
+        "nearest_enemy_range_m": 1133.5855083549413,
+        "attack_window_open": true,
+        "threat_level": "high",
+        "threat_score": 0.7
+      }
+    },
+    "B0100": {
+      "step": 400,
+      "schema_version": 1,
+      "tracks": [
+        {
+          "track_id": "A0100",
+          "target_uid": "A0100",
+          "contact_type": "aircraft",
+          "position": [
+            114.59708683781211,
+            -307.83754609840327,
+            117.19497436393745
+          ],
+          "velocity": [
+            19.824701145042095,
+            24.657199474137578,
+            -10.919504819824597
+          ],
+          "quality": "RELIABLE",
+          "confidence": 0.9500000000000001,
+          "sources": [
+            "RADAR",
+            "DATALINK"
+          ],
+          "last_updated": 80.0000000000006,
+          "is_hostile": true,
+          "classification": "HELICOPTER"
+        }
+      ],
+      "track_count": 1,
+      "reliable_track_count": 1,
+      "threat_summary": {
+        "threat_level": "high",
+        "aircraft_count": 1,
+        "missile_count": 0,
+        "attack_window_open": true
+      },
+      "nearest_threat": {
+        "target_uid": "A0100",
+        "range_m": 1275.273482262338
+      },
+      "situation": {
+        "step": 400,
+        "local_aircraft_count": 0,
+        "local_missile_count": 0,
+        "shared_aircraft_count": 3,
+        "shared_missile_count": 0,
+        "known_enemy_aircraft": [
+          "A0100",
+          "A0200",
+          "A0300"
+        ],
+        "known_hostile_missiles": [],
+        "nearest_enemy_uid": "A0100",
+        "nearest_enemy_range_m": 1275.273482262338,
+        "attack_window_open": true,
+        "threat_level": "high",
+        "threat_score": 0.7
+      }
+    },
+    "B0200": {
+      "step": 400,
+      "schema_version": 1,
+      "tracks": [
+        {
+          "track_id": "A0100",
+          "target_uid": "A0100",
+          "contact_type": "aircraft",
+          "position": [
+            121.39426910070752,
+            -10.760389924401451,
+            84.46788648827535
+          ],
+          "velocity": [
+            26.769284704615373,
+            21.600925293903618,
+            -13.054301335792127
+          ],
+          "quality": "RELIABLE",
+          "confidence": 0.9500000000000001,
+          "sources": [
+            "DATALINK",
+            "RADAR"
+          ],
+          "last_updated": 80.0000000000006,
+          "is_hostile": true,
+          "classification": "HELICOPTER"
+        }
+      ],
+      "track_count": 1,
+      "reliable_track_count": 1,
+      "threat_summary": {
+        "threat_level": "high",
+        "aircraft_count": 1,
+        "missile_count": 0,
+        "attack_window_open": true
+      },
+      "nearest_threat": {
+        "target_uid": "A0100",
+        "range_m": 5011.435139026222
+      },
+      "situation": {
+        "step": 400,
+        "local_aircraft_count": 0,
+        "local_missile_count": 0,
+        "shared_aircraft_count": 3,
+        "shared_missile_count": 0,
+        "known_enemy_aircraft": [
+          "A0100",
+          "A0200",
+          "A0300"
+        ],
+        "known_hostile_missiles": [],
+        "nearest_enemy_uid": "A0100",
+        "nearest_enemy_range_m": 5011.435139026222,
+        "attack_window_open": true,
+        "threat_level": "high",
+        "threat_score": 0.7
+      }
+    }
+  },
+  "comm_network": {
+    "A0100": {
+      "schema_version": 1,
+      "link_state": "up",
+      "latency_mode": "low",
+      "latency_ms": 50.897059994782,
+      "packet_loss": 0.001451222599745001,
+      "partners_reachable": [
+        "A0200",
+        "A0300"
+      ],
+      "partner_links": {
+        "A0200": {
+          "link_state": "up",
+          "latency_ms": 50.826638256400656,
+          "packet_loss": 0.0012399573846009846,
+          "distance_m": 1653.276512801313
+        },
+        "A0300": {
+          "link_state": "up",
+          "latency_ms": 50.96748173316333,
+          "packet_loss": 0.001451222599745001,
+          "distance_m": 1934.963466326668
+        }
+      },
+      "ground_link_state": "up",
+      "mesh_reachable": [
+        "A0200",
+        "A0300"
+      ]
+    },
+    "A0200": {
+      "schema_version": 1,
+      "link_state": "up",
+      "latency_mode": "low",
+      "latency_ms": 50.484155867361864,
+      "packet_loss": 0.0012399573846009846,
+      "partners_reachable": [
+        "A0100",
+        "A0300"
+      ],
+      "partner_links": {
+        "A0100": {
+          "link_state": "up",
+          "latency_ms": 50.826638256400656,
+          "packet_loss": 0.0012399573846009846,
+          "distance_m": 1653.276512801313
+        },
+        "A0300": {
+          "link_state": "up",
+          "latency_ms": 50.14167347832307,
+          "packet_loss": 0.00021251021748460312,
+          "distance_m": 283.3469566461375
+        }
+      },
+      "ground_link_state": "up",
+      "mesh_reachable": [
+        "A0100",
+        "A0300"
+      ]
+    },
+    "A0300": {
+      "schema_version": 1,
+      "link_state": "up",
+      "latency_mode": "low",
+      "latency_ms": 50.554577605743205,
+      "packet_loss": 0.001451222599745001,
+      "partners_reachable": [
+        "A0100",
+        "A0200"
+      ],
+      "partner_links": {
+        "A0100": {
+          "link_state": "up",
+          "latency_ms": 50.96748173316333,
+          "packet_loss": 0.001451222599745001,
+          "distance_m": 1934.963466326668
+        },
+        "A0200": {
+          "link_state": "up",
+          "latency_ms": 50.14167347832307,
+          "packet_loss": 0.00021251021748460312,
+          "distance_m": 283.3469566461375
+        }
+      },
+      "ground_link_state": "up",
+      "mesh_reachable": [
+        "A0100",
+        "A0200"
+      ]
+    },
+    "B0100": {
+      "schema_version": 1,
+      "link_state": "up",
+      "latency_mode": "low",
+      "latency_ms": 52.06806284680766,
+      "packet_loss": 0.003102094270211495,
+      "partners_reachable": [
+        "B0200"
+      ],
+      "partner_links": {
+        "B0200": {
+          "link_state": "up",
+          "latency_ms": 52.06806284680766,
+          "packet_loss": 0.003102094270211495,
+          "distance_m": 4136.125693615327
+        }
+      },
+      "ground_link_state": "up",
+      "mesh_reachable": [
+        "B0200"
+      ]
+    },
+    "B0200": {
+      "schema_version": 1,
+      "link_state": "up",
+      "latency_mode": "low",
+      "latency_ms": 52.06806284680766,
+      "packet_loss": 0.003102094270211495,
+      "partners_reachable": [
+        "B0100"
+      ],
+      "partner_links": {
+        "B0100": {
+          "link_state": "up",
+          "latency_ms": 52.06806284680766,
+          "packet_loss": 0.003102094270211495,
+          "distance_m": 4136.125693615327
+        }
+      },
+      "ground_link_state": "up",
+      "mesh_reachable": [
+        "B0100"
+      ]
+    }
+  },
+  "comm_messages": {
+    "A0100": [
+      {
+        "schema_version": 1,
+        "msg_id": "A0100:link:395",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0100",
+        "dest_uid": null,
+        "timestamp_s": 79.0,
+        "payload": {
+          "step_index": 395,
+          "link_state": "up",
+          "latency_ms": 50.903126574179055,
+          "latency_mode": "low",
+          "packet_loss": 0.001460951139323571
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0100:track:B0100:395",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.0,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 395
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0100:track:B0200:395",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.0,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 395
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100:link:396",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0100",
+        "dest_uid": null,
+        "timestamp_s": 79.2,
+        "payload": {
+          "step_index": 396,
+          "link_state": "up",
+          "latency_ms": 50.90220655063013,
+          "latency_mode": "low",
+          "packet_loss": 0.0014594653616145073
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0100:track:B0100:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0100:track:B0200:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100:link:397",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0100",
+        "dest_uid": null,
+        "timestamp_s": 79.4,
+        "payload": {
+          "step_index": 397,
+          "link_state": "up",
+          "latency_ms": 50.90115294077476,
+          "latency_mode": "low",
+          "packet_loss": 0.0014577690435467348
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0100:track:B0100:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0100:track:B0200:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100:link:398",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0100",
+        "dest_uid": null,
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "step_index": 398,
+          "link_state": "up",
+          "latency_ms": 50.89995220483299,
+          "latency_mode": "low",
+          "packet_loss": 0.0014558420276258677
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0100:track:B0100:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0100:track:B0200:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100:link:399",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0100",
+        "dest_uid": null,
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "step_index": 399,
+          "link_state": "up",
+          "latency_ms": 50.898591758715895,
+          "latency_mode": "low",
+          "packet_loss": 0.001453665615101506
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0100:track:B0100:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0100:track:B0200:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0100",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100:link:400",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0100",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up",
+          "latency_ms": 50.897059994782,
+          "latency_mode": "low",
+          "packet_loss": 0.001451222599745001
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0100:track:B0100:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0100",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0100:track:B0200:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0100",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100:sys:400",
+        "type": "SYSTEM_STATUS",
+        "category": "status",
+        "source_uid": "A0100",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100:status:400",
+        "type": "STATUS_REPORT",
+        "category": "status",
+        "source_uid": "A0100",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "assigned_task": "rtb"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      }
+    ],
+    "A0200": [
+      {
+        "schema_version": 1,
+        "msg_id": "A0200:link:395",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0200",
+        "dest_uid": null,
+        "timestamp_s": 79.0,
+        "payload": {
+          "step_index": 395,
+          "link_state": "up",
+          "latency_ms": 50.487333160584335,
+          "latency_mode": "low",
+          "packet_loss": 0.001248428583213578
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0200:track:B0100:395",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.0,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 395
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0200:track:B0200:395",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.0,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 395
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200:link:396",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0200",
+        "dest_uid": null,
+        "timestamp_s": 79.2,
+        "payload": {
+          "step_index": 396,
+          "link_state": "up",
+          "latency_ms": 50.48684897127464,
+          "latency_mode": "low",
+          "packet_loss": 0.0012471542902759028
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0200:track:B0100:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0200:track:B0200:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200:link:397",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0200",
+        "dest_uid": null,
+        "timestamp_s": 79.4,
+        "payload": {
+          "step_index": 397,
+          "link_state": "up",
+          "latency_ms": 50.48629539037442,
+          "latency_mode": "low",
+          "packet_loss": 0.0012456897787775421
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0200:track:B0100:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0200:track:B0200:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200:link:398",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0200",
+        "dest_uid": null,
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "step_index": 398,
+          "link_state": "up",
+          "latency_ms": 50.48566592361827,
+          "latency_mode": "low",
+          "packet_loss": 0.001244014586873108
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0200:track:B0100:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0200:track:B0200:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200:link:399",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0200",
+        "dest_uid": null,
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "step_index": 399,
+          "link_state": "up",
+          "latency_ms": 50.48495457751173,
+          "latency_mode": "low",
+          "packet_loss": 0.0012421096610461659
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0200:track:B0100:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0200:track:B0200:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0200",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200:link:400",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0200",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up",
+          "latency_ms": 50.484155867361864,
+          "latency_mode": "low",
+          "packet_loss": 0.0012399573846009846
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0200:track:B0100:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0200",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300->A0200:track:B0200:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0300",
+        "dest_uid": "A0200",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200:sys:400",
+        "type": "SYSTEM_STATUS",
+        "category": "status",
+        "source_uid": "A0200",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200:status:400",
+        "type": "STATUS_REPORT",
+        "category": "status",
+        "source_uid": "A0200",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "assigned_task": "rtb"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      }
+    ],
+    "A0300": [
+      {
+        "schema_version": 1,
+        "msg_id": "A0300:link:395",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0300",
+        "dest_uid": null,
+        "timestamp_s": 79.0,
+        "payload": {
+          "step_index": 395,
+          "link_state": "up",
+          "latency_ms": 50.558174012620995,
+          "latency_mode": "low",
+          "packet_loss": 0.001460951139323571
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0300:track:B0100:395",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.0,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 395
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0300:track:B0200:395",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.0,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 395
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300:link:396",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0300",
+        "dest_uid": null,
+        "timestamp_s": 79.2,
+        "payload": {
+          "step_index": 396,
+          "link_state": "up",
+          "latency_ms": 50.55761932838751,
+          "latency_mode": "low",
+          "packet_loss": 0.0014594653616145073
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0300:track:B0100:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0300:track:B0200:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300:link:397",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0300",
+        "dest_uid": null,
+        "timestamp_s": 79.4,
+        "payload": {
+          "step_index": 397,
+          "link_state": "up",
+          "latency_ms": 50.55698847863082,
+          "latency_mode": "low",
+          "packet_loss": 0.0014577690435467348
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0300:track:B0100:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0300:track:B0200:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300:link:398",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0300",
+        "dest_uid": null,
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "step_index": 398,
+          "link_state": "up",
+          "latency_ms": 50.556275070535854,
+          "latency_mode": "low",
+          "packet_loss": 0.0014558420276258677
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0300:track:B0100:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0300:track:B0200:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300:link:399",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0300",
+        "dest_uid": null,
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "step_index": 399,
+          "link_state": "up",
+          "latency_ms": 50.55547322886351,
+          "latency_mode": "low",
+          "packet_loss": 0.001453665615101506
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0300:track:B0100:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0300:track:B0200:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0300",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300:link:400",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "A0300",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up",
+          "latency_ms": 50.554577605743205,
+          "latency_mode": "low",
+          "packet_loss": 0.001451222599745001
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0100->A0300:track:B0100:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0100",
+        "dest_uid": "A0300",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "B0100",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0200->A0300:track:B0200:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "A0200",
+        "dest_uid": "A0300",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "B0200",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300:sys:400",
+        "type": "SYSTEM_STATUS",
+        "category": "status",
+        "source_uid": "A0300",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "A0300:status:400",
+        "type": "STATUS_REPORT",
+        "category": "status",
+        "source_uid": "A0300",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "assigned_task": "rtb"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      }
+    ],
+    "B0100": [
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0100:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "A0100",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0200:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100:link:397",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "B0100",
+        "dest_uid": null,
+        "timestamp_s": 79.4,
+        "payload": {
+          "step_index": 397,
+          "link_state": "up",
+          "latency_ms": 52.06225576114788,
+          "latency_mode": "low",
+          "packet_loss": 0.0030933836417218244
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0300:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "A0300",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0100:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "A0100",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0200:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100:link:398",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "B0100",
+        "dest_uid": null,
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "step_index": 398,
+          "link_state": "up",
+          "latency_ms": 52.06420403198045,
+          "latency_mode": "low",
+          "packet_loss": 0.003096306047970678
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0300:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "A0300",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0100:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "A0100",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0200:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100:link:399",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "B0100",
+        "dest_uid": null,
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "step_index": 399,
+          "link_state": "up",
+          "latency_ms": 52.0661401243152,
+          "latency_mode": "low",
+          "packet_loss": 0.0030992101864727984
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0300:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "A0300",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0100:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "A0100",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0200:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100:link:400",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "B0100",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up",
+          "latency_ms": 52.06806284680766,
+          "latency_mode": "low",
+          "packet_loss": 0.003102094270211495
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0300:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "A0300",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0100:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "A0100",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200->B0100:track:A0200:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0200",
+        "dest_uid": "B0100",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100:sys:400",
+        "type": "SYSTEM_STATUS",
+        "category": "status",
+        "source_uid": "B0100",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100:status:400",
+        "type": "STATUS_REPORT",
+        "category": "status",
+        "source_uid": "B0100",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "assigned_task": "free"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      }
+    ],
+    "B0200": [
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0300:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "A0300",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0200:396",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.2,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 396
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200:link:397",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "B0200",
+        "dest_uid": null,
+        "timestamp_s": 79.4,
+        "payload": {
+          "step_index": 397,
+          "link_state": "up",
+          "latency_ms": 52.06225576114788,
+          "latency_mode": "low",
+          "packet_loss": 0.0030933836417218244
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0100:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "A0100",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0300:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "A0300",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0200:397",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.4,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 397
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200:link:398",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "B0200",
+        "dest_uid": null,
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "step_index": 398,
+          "link_state": "up",
+          "latency_ms": 52.06420403198045,
+          "latency_mode": "low",
+          "packet_loss": 0.003096306047970678
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0100:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "A0100",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0300:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "A0300",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0200:398",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.60000000000001,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 398
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200:link:399",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "B0200",
+        "dest_uid": null,
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "step_index": 399,
+          "link_state": "up",
+          "latency_ms": 52.0661401243152,
+          "latency_mode": "low",
+          "packet_loss": 0.0030992101864727984
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0100:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "A0100",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0300:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "A0300",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0200:399",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 79.80000000000001,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 399
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200:link:400",
+        "type": "LINK_STATUS",
+        "category": "status",
+        "source_uid": "B0200",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up",
+          "latency_ms": 52.06806284680766,
+          "latency_mode": "low",
+          "packet_loss": 0.003102094270211495
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0100:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "A0100",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0300:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "A0300",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0100->B0200:track:A0200:400",
+        "type": "TRACK_SHARE",
+        "category": "situation",
+        "source_uid": "B0100",
+        "dest_uid": "B0200",
+        "timestamp_s": 80.0,
+        "payload": {
+          "target_uid": "A0200",
+          "step_index": 400
+        },
+        "priority": "normal",
+        "latency_class": "low",
+        "direction": "in",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200:sys:400",
+        "type": "SYSTEM_STATUS",
+        "category": "status",
+        "source_uid": "B0200",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "link_state": "up"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      },
+      {
+        "schema_version": 1,
+        "msg_id": "B0200:status:400",
+        "type": "STATUS_REPORT",
+        "category": "status",
+        "source_uid": "B0200",
+        "dest_uid": null,
+        "timestamp_s": 80.0,
+        "payload": {
+          "step_index": 400,
+          "assigned_task": "free"
+        },
+        "priority": "low",
+        "latency_class": "low",
+        "direction": "out",
+        "status": "success"
+      }
+    ]
+  },
+  "formation": {
+    "A0100": {
+      "role": "LEADER",
+      "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "leader": "A0100",
+      "alive": true,
+      "in_formation": true,
+      "deviation_m": 0.0
+    },
+    "A0200": {
+      "role": "WINGMAN",
+      "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "leader": "A0100",
+      "alive": true,
+      "in_formation": false,
+      "deviation_m": 1981.6602092278965,
+      "heading_ok": false,
+      "heading_error_deg": 76.28046883189192
+    },
+    "A0300": {
+      "role": "WINGMAN",
+      "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "leader": "A0100",
+      "alive": true,
+      "in_formation": false,
+      "deviation_m": 2597.780818251572,
+      "heading_ok": false,
+      "heading_error_deg": 79.24123105594822
+    },
+    "B0100": {
+      "role": "LEADER",
+      "formation_id": "blue_a",
+      "leader": "B0100",
+      "alive": true,
+      "in_formation": true,
+      "deviation_m": 0.0
+    },
+    "B0200": {
+      "role": "WINGMAN",
+      "formation_id": "blue_a",
+      "leader": "B0100",
+      "alive": true,
+      "in_formation": false,
+      "deviation_m": 4024.2140557759894,
+      "heading_ok": true,
+      "heading_error_deg": 34.41172745724481
+    }
+  },
+  "formations": {
+    "blue_a": {
+      "formation_id": "blue_a",
+      "formation_type": "LINE_ASTERN",
+      "is_active": true,
+      "alive_count": 2,
+      "spacing": 350.0,
+      "tactical_state": "cruise",
+      "leader": {
+        "uid": "B0100",
+        "alive": true
+      },
+      "wingmen": [
+        {
+          "uid": "B0200",
+          "alive": true,
+          "index": 0,
+          "in_formation": false,
+          "deviation_m": 4024.2140557759894,
+          "heading_ok": true,
+          "heading_error_deg": 34.41172745724481
+        }
+      ]
+    },
+    "red_a_a_a_a_a_a_a_a_a_a_a_a_a": {
+      "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "formation_type": "LINE_ASTERN",
+      "is_active": true,
+      "alive_count": 3,
+      "spacing": 350.0,
+      "tactical_state": "cruise",
+      "leader": {
+        "uid": "A0100",
+        "alive": true
+      },
+      "wingmen": [
+        {
+          "uid": "A0200",
+          "alive": true,
+          "index": 0,
+          "in_formation": false,
+          "deviation_m": 1981.6602092278965,
+          "heading_ok": false,
+          "heading_error_deg": 76.28046883189192
+        },
+        {
+          "uid": "A0300",
+          "alive": true,
+          "index": 1,
+          "in_formation": false,
+          "deviation_m": 2597.780818251572,
+          "heading_ok": false,
+          "heading_error_deg": 79.24123105594822
+        }
+      ]
+    }
+  },
+  "formation_store": {
+    "blue_a": {
+      "formation_type": "LINE_ASTERN",
+      "spacing": 350.0,
+      "leader_uid": "B0100",
+      "wingmen_uids": [
+        "B0200"
+      ],
+      "history": []
+    },
+    "red_a_a_a_a_a_a_a_a_a_a_a_a_a": {
+      "formation_type": "LINE_ASTERN",
+      "spacing": 350.0,
+      "leader_uid": "A0100",
+      "wingmen_uids": [
+        "A0200",
+        "A0300"
+      ],
+      "history": []
+    }
+  },
+  "formation_datalink": {
+    "A0100": {
+      "own_formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "team_formations": [
+        {
+          "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+          "leader": "A0100",
+          "members": [
+            "A0100",
+            "A0200",
+            "A0300"
+          ],
+          "formation_type": "LINE_ASTERN",
+          "spacing": 350.0,
+          "alive_count": 3,
+          "tactical_state": "cruise",
+          "threat_level": "high",
+          "nearest_enemy_uid": "B0100",
+          "nearest_enemy_range_m": 2179.1323993859746,
+          "known_enemy_aircraft": [
+            "B0100",
+            "B0200"
+          ]
+        }
+      ],
+      "peer_formations": []
+    },
+    "A0200": {
+      "own_formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "team_formations": [
+        {
+          "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+          "leader": "A0100",
+          "members": [
+            "A0100",
+            "A0200",
+            "A0300"
+          ],
+          "formation_type": "LINE_ASTERN",
+          "spacing": 350.0,
+          "alive_count": 3,
+          "tactical_state": "cruise",
+          "threat_level": "high",
+          "nearest_enemy_uid": "B0100",
+          "nearest_enemy_range_m": 2179.1323993859746,
+          "known_enemy_aircraft": [
+            "B0100",
+            "B0200"
+          ]
+        }
+      ],
+      "peer_formations": []
+    },
+    "A0300": {
+      "own_formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+      "team_formations": [
+        {
+          "formation_id": "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+          "leader": "A0100",
+          "members": [
+            "A0100",
+            "A0200",
+            "A0300"
+          ],
+          "formation_type": "LINE_ASTERN",
+          "spacing": 350.0,
+          "alive_count": 3,
+          "tactical_state": "cruise",
+          "threat_level": "high",
+          "nearest_enemy_uid": "B0100",
+          "nearest_enemy_range_m": 2179.1323993859746,
+          "known_enemy_aircraft": [
+            "B0100",
+            "B0200"
+          ]
+        }
+      ],
+      "peer_formations": []
+    },
+    "B0100": {
+      "own_formation_id": "blue_a",
+      "team_formations": [
+        {
+          "formation_id": "blue_a",
+          "leader": "B0100",
+          "members": [
+            "B0100",
+            "B0200"
+          ],
+          "formation_type": "LINE_ASTERN",
+          "spacing": 350.0,
+          "alive_count": 2,
+          "tactical_state": "cruise",
+          "threat_level": "high",
+          "nearest_enemy_uid": "A0100",
+          "nearest_enemy_range_m": 1275.273482262338,
+          "known_enemy_aircraft": [
+            "A0100",
+            "A0200",
+            "A0300"
+          ]
+        }
+      ],
+      "peer_formations": []
+    },
+    "B0200": {
+      "own_formation_id": "blue_a",
+      "team_formations": [
+        {
+          "formation_id": "blue_a",
+          "leader": "B0100",
+          "members": [
+            "B0100",
+            "B0200"
+          ],
+          "formation_type": "LINE_ASTERN",
+          "spacing": 350.0,
+          "alive_count": 2,
+          "tactical_state": "cruise",
+          "threat_level": "high",
+          "nearest_enemy_uid": "A0100",
+          "nearest_enemy_range_m": 1275.273482262338,
+          "known_enemy_aircraft": [
+            "A0100",
+            "A0200",
+            "A0300"
+          ]
+        }
+      ],
+      "peer_formations": []
+    }
+  },
+  "formation_events": [
+    {
+      "type": "split",
+      "source": "red_a",
+      "created": [
+        "red_a_a",
+        "red_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 1
+    },
+    {
+      "type": "split",
+      "source": "red_a_a",
+      "created": [
+        "red_a_a_a",
+        "red_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 11
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a",
+      "created": [
+        "red_a_a_a_a",
+        "red_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 21
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a_a",
+      "created": [
+        "red_a_a_a_a_a",
+        "red_a_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 31
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a_a_a",
+      "created": [
+        "red_a_a_a_a_a_a",
+        "red_a_a_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 41
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a_a_a_a",
+      "created": [
+        "red_a_a_a_a_a_a_a",
+        "red_a_a_a_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 51
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a_a_a_a_a",
+      "created": [
+        "red_a_a_a_a_a_a_a_a",
+        "red_a_a_a_a_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 61
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a_a_a_a_a_a",
+      "created": [
+        "red_a_a_a_a_a_a_a_a_a",
+        "red_a_a_a_a_a_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 71
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a_a_a_a_a_a_a",
+      "created": [
+        "red_a_a_a_a_a_a_a_a_a_a",
+        "red_a_a_a_a_a_a_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 81
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a_a_a_a_a_a_a_a",
+      "created": [
+        "red_a_a_a_a_a_a_a_a_a_a_a",
+        "red_a_a_a_a_a_a_a_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 91
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a_a_a_a_a_a_a_a_a",
+      "created": [
+        "red_a_a_a_a_a_a_a_a_a_a_a_a",
+        "red_a_a_a_a_a_a_a_a_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 101
+    },
+    {
+      "type": "split",
+      "source": "red_a_a_a_a_a_a_a_a_a_a_a_a",
+      "created": [
+        "red_a_a_a_a_a_a_a_a_a_a_a_a_a",
+        "red_a_a_a_a_a_a_a_a_a_a_a_a_b"
+      ],
+      "reason": "search_gap_large",
+      "step": 111
+    }
+  ],
+  "command_decision": {
+    "A0100": {
+      "recommended_action": "patrol",
+      "confidence": 0.0,
+      "reasoning": "",
+      "commands": [],
+      "context": {},
+      "task_plan": {
+        "plan_id": "tp_A0100_00080",
+        "phases": [
+          {
+            "phase_id": "p1",
+            "name": "patrol",
+            "assigned_uids": [
+              "A0100",
+              "A0200",
+              "A0300"
+            ],
+            "target_id": null,
+            "waypoint": [
+              5.417177817435004e-11,
+              -1.0797407412610482e-10,
+              914.4000000008406
+            ],
+            "estimated_duration_s": 120.0,
+            "eta_s": 120.0
+          }
+        ],
+        "total_estimated_duration_s": 120.0,
+        "created_at_s": 79.60000000000001,
+        "recommended_action": "patrol"
+      },
+      "execution_metrics": {
+        "phase_index": 0,
+        "phase_elapsed_s": 0.3999999999999915,
+        "phase_remaining_s": 119.60000000000001,
+        "plan_progress": 0.0033333333333332624
+      },
+      "engagement_rule": "WEAPONS_HOLD"
+    },
+    "B0100": {
+      "recommended_action": "patrol",
+      "confidence": 0.0,
+      "reasoning": "",
+      "commands": [],
+      "context": {},
+      "task_plan": {
+        "plan_id": "tp_B0100_00080",
+        "phases": [
+          {
+            "phase_id": "p1",
+            "name": "patrol",
+            "assigned_uids": [
+              "B0100",
+              "B0200"
+            ],
+            "target_id": null,
+            "waypoint": [
+              88.58109291944955,
+              -1596.7520354012838,
+              276.7791503506948
+            ],
+            "estimated_duration_s": 120.0,
+            "eta_s": 120.0
+          }
+        ],
+        "total_estimated_duration_s": 120.0,
+        "created_at_s": 79.60000000000001,
+        "recommended_action": "patrol"
+      },
+      "execution_metrics": {
+        "phase_index": 0,
+        "phase_elapsed_s": 0.3999999999999915,
+        "phase_remaining_s": 119.60000000000001,
+        "plan_progress": 0.0033333333333332624
+      },
+      "engagement_rule": "WEAPONS_HOLD"
+    }
+  },
+  "command_plans": {
+    "tp_A0100_00080": {
+      "leader_uid": "A0100",
+      "plan_id": "tp_A0100_00080",
+      "phases": [
+        {
+          "phase_id": "p1",
+          "name": "patrol",
+          "assigned_uids": [
+            "A0100",
+            "A0200",
+            "A0300"
+          ],
+          "target_id": null,
+          "waypoint": [
+            5.417177817435004e-11,
+            -1.0797407412610482e-10,
+            914.4000000008406
+          ],
+          "estimated_duration_s": 120.0,
+          "eta_s": 120.0
+        }
+      ],
+      "total_estimated_duration_s": 120.0,
+      "created_at_s": 79.60000000000001,
+      "recommended_action": "patrol"
+    },
+    "tp_B0100_00080": {
+      "leader_uid": "B0100",
+      "plan_id": "tp_B0100_00080",
+      "phases": [
+        {
+          "phase_id": "p1",
+          "name": "patrol",
+          "assigned_uids": [
+            "B0100",
+            "B0200"
+          ],
+          "target_id": null,
+          "waypoint": [
+            88.58109291944955,
+            -1596.7520354012838,
+            276.7791503506948
+          ],
+          "estimated_duration_s": 120.0,
+          "eta_s": 120.0
+        }
+      ],
+      "total_estimated_duration_s": 120.0,
+      "created_at_s": 79.60000000000001,
+      "recommended_action": "patrol"
+    }
+  },
+  "commands": {
+    "A0100": {
+      "pending_commands": [],
+      "is_leader": true
+    },
+    "A0200": {
+      "pending_commands": [],
+      "is_leader": false
+    },
+    "A0300": {
+      "pending_commands": [],
+      "is_leader": false
+    },
+    "B0100": {
+      "pending_commands": [],
+      "is_leader": true
+    },
+    "B0200": {
+      "pending_commands": [],
+      "is_leader": false
+    }
+  },
+  "task_assignment": {
+    "A0100": {
+      "assigned_task": "rtb",
+      "assigned_target_id": null,
+      "has_waypoint": true,
+      "engagement_rule": "WEAPONS_HOLD"
+    },
+    "A0200": {
+      "assigned_task": "rtb",
+      "assigned_target_id": null,
+      "has_waypoint": true,
+      "engagement_rule": "WEAPONS_HOLD"
+    },
+    "A0300": {
+      "assigned_task": "rtb",
+      "assigned_target_id": null,
+      "has_waypoint": true,
+      "engagement_rule": "WEAPONS_HOLD"
+    },
+    "B0100": {
+      "assigned_task": "free",
+      "assigned_target_id": null,
+      "has_waypoint": false,
+      "engagement_rule": "WEAPONS_HOLD"
+    },
+    "B0200": {
+      "assigned_task": "free",
+      "assigned_target_id": null,
+      "has_waypoint": false,
+      "engagement_rule": "WEAPONS_HOLD"
+    }
+  },
+  "command_tracking": {
+    "A0100": {
+      "mode": "preset_route",
+      "active": true
+    },
+    "A0200": {
+      "mode": "preset_route",
+      "active": true
+    },
+    "A0300": {
+      "mode": "preset_route",
+      "active": true
+    },
+    "B0100": {
+      "mode": "preset_route",
+      "active": false
+    },
+    "B0200": {
+      "mode": "preset_route",
+      "active": false
+    }
+  },
+  "remaining_missiles": {
+    "A0100": 0,
+    "A0200": 0,
+    "A0300": 0,
+    "B0100": 0,
+    "B0200": 0
+  },
+  "mission_geometry": {
+    "search_area": {
+      "type": "rect",
+      "center": [
+        120.02,
+        60.04
+      ],
+      "width_km": 10.0,
+      "height_km": 10.0
+    },
+    "coverage": {
+      "threshold": 0.85,
+      "grid_cell_km": 1.0,
+      "azimuth_fov_deg": 140.0,
+      "sample_spacing_m": 300.0,
+      "rotary_omni_speed_mps": 25.0,
+      "rotary_scan_fov_deg": 360.0,
+      "rotary_scan_range_m": 2800.0
+    },
+    "patrol": {
+      "num_legs": 14,
+      "arrival_radius_m": 1200.0,
+      "wingman_strip_offset": 3,
+      "min_patrol_steps": 250
+    },
+    "gap_replan": {
+      "large_gap_ratio": 0.08,
+      "split_cooldown_steps": 20,
+      "mop_up_margin": 0.05,
+      "merge_after_gap": true
+    },
+    "identify": {
+      "track_confirm_steps": 3,
+      "require_all": true
+    }
+  },
+  "session_overlay": {
+    "fleet": {
+      "red_uids": [
+        "A0100",
+        "A0200",
+        "A0300"
+      ],
+      "blue_uids": [
+        "B0100",
+        "B0200"
+      ]
+    },
+    "mission_geometry": {
+      "search_area": {
+        "type": "rect",
+        "center": [
+          120.02,
+          60.04
+        ],
+        "width_km": 10.0,
+        "height_km": 10.0
+      },
+      "coverage": {
+        "threshold": 0.85,
+        "grid_cell_km": 1.0,
+        "azimuth_fov_deg": 140.0,
+        "sample_spacing_m": 300.0,
+        "rotary_omni_speed_mps": 25.0,
+        "rotary_scan_fov_deg": 360.0,
+        "rotary_scan_range_m": 2800.0
+      },
+      "patrol": {
+        "num_legs": 14,
+        "arrival_radius_m": 1200.0,
+        "wingman_strip_offset": 3,
+        "min_patrol_steps": 250
+      },
+      "gap_replan": {
+        "large_gap_ratio": 0.08,
+        "split_cooldown_steps": 20,
+        "mop_up_margin": 0.05,
+        "merge_after_gap": true
+      },
+      "identify": {
+        "track_confirm_steps": 3,
+        "require_all": true
+      }
+    },
+    "enemy_behavior": "maneuver",
+    "task": "cluster_search",
+    "cluster_preset": "search",
+    "cluster_decision_mode": "human_in_loop",
+    "flight_mode": "rule_only",
+    "enable_cluster_control": true,
+    "enable_cluster_snapshot": true,
+    "formation_locked": false,
+    "engagement_rule": "WEAPONS_HOLD",
+    "action_high_level_weight": 1.0,
+    "recognition_enabled": true,
+    "mission_lifecycle": {
+      "rtb_arrival_radius_m": 2200.0,
+      "rtb_arrival_alt_tolerance_m": 400.0,
+      "rtb_require_altitude_match": false
+    },
+    "max_steps": 3000,
+    "search_sensor_stack": true
+  },
+  "coverage_grid_cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 0,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 0,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 0,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 0,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 0,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 0,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 1,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 1,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 1,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 2,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 2,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 2,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 3,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 3,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 3,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 3,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 3,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 3,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 4,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 4,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 4,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 4,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 4,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 4,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 4,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 4,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 4,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 4,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 5,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 5,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 5,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 5,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 5,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 5,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 5,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 5,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 5,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 5,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 6,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 6,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 6,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 6,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 6,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 6,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 6,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 6,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 6,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 6,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 7,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 7,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 7,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 7,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 7,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 7,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 7,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 7,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 7,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 7,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 8,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 8,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 8,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 8,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 8,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 8,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 8,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 8,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 8,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 8,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 9,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 9,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 9,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 9,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 9,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 9,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 9,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 9,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 9,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 9,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    }
+  ],
+  "cluster_coverage_grid_cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 0,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 0,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 0,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 0,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 0,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 0,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 59.994954954954956,
+        "max_lat": 60.00396396396396,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 1,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 1,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 1,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.00396396396396,
+        "max_lat": 60.012972972972975,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 2,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 2,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 2,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.012972972972975,
+        "max_lat": 60.02198198198198,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 3,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 3,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 3,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 3,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 3,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 3,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.02198198198198,
+        "max_lat": 60.03099099099099,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 4,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 4,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 4,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 4,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 4,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 4,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 4,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 4,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 4,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 4,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.03099099099099,
+        "max_lat": 60.04,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 5,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 5,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 5,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 5,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 5,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 5,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 5,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 5,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 5,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 5,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.04,
+        "max_lat": 60.049009009009005,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 6,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 6,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 6,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 6,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 6,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 6,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 6,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 6,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 6,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 6,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.049009009009005,
+        "max_lat": 60.05801801801802,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 7,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 7,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 7,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 7,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 7,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 7,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 7,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 7,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 7,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 7,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.05801801801802,
+        "max_lat": 60.067027027027024,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 8,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 8,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 8,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 8,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 8,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 8,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 8,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 8,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 8,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 8,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.067027027027024,
+        "max_lat": 60.07603603603604,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    },
+    {
+      "row": 9,
+      "col": 0,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 119.9298008191265,
+        "max_lon": 119.94784065530119
+      }
+    },
+    {
+      "row": 9,
+      "col": 1,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 119.94784065530119,
+        "max_lon": 119.9658804914759
+      }
+    },
+    {
+      "row": 9,
+      "col": 2,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 119.9658804914759,
+        "max_lon": 119.9839203276506
+      }
+    },
+    {
+      "row": 9,
+      "col": 3,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 119.9839203276506,
+        "max_lon": 120.0019601638253
+      }
+    },
+    {
+      "row": 9,
+      "col": 4,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.0019601638253,
+        "max_lon": 120.02
+      }
+    },
+    {
+      "row": 9,
+      "col": 5,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.02,
+        "max_lon": 120.03803983617469
+      }
+    },
+    {
+      "row": 9,
+      "col": 6,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.03803983617469,
+        "max_lon": 120.0560796723494
+      }
+    },
+    {
+      "row": 9,
+      "col": 7,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.0560796723494,
+        "max_lon": 120.07411950852409
+      }
+    },
+    {
+      "row": 9,
+      "col": 8,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.07411950852409,
+        "max_lon": 120.0921593446988
+      }
+    },
+    {
+      "row": 9,
+      "col": 9,
+      "covered": true,
+      "bounds": {
+        "min_lat": 60.07603603603604,
+        "max_lat": 60.08504504504504,
+        "min_lon": 120.0921593446988,
+        "max_lon": 120.1101991808735
+      }
+    }
+  ],
+  "cluster_mission_progress": {
+    "search": {
+      "enabled": true,
+      "coverage_ratio": 1.0,
+      "coverage_percent": 100.0,
+      "covered_cells": 100,
+      "total_cells": 100,
+      "target_ratio": 0.85,
+      "target_met": true
+    },
+    "targets_identified": 2,
+    "targets_required": 2,
+    "objectives_met": true,
+    "gap": {
+      "uncovered_count": 0,
+      "uncovered_ratio": 0.0
+    }
+  },
+  "departure_points": {
+    "A0100": [
+      5.417177817435004e-11,
+      -1.0797407412610482e-10,
+      914.4000000008406
+    ],
+    "A0200": [
+      0.01054421700354169,
+      279.0399057347369,
+      914.3939122943465
+    ],
+    "A0300": [
+      0.042176867091541226,
+      558.0798093458616,
+      914.3756491753029
+    ]
+  },
+  "session_id": "b7f221b1-0e2e-47aa-9e6f-358fb611e62d",
+  "session_status": "running"
+}

@@ -1,0 +1,7 @@
+# Optional: RL training, neural benchmark, rendering (install after requirements.txt)
+# PyTorch is installed separately by scripts/setup_venv.ps1 (-Cuda / -Cpu).
+-r requirements.txt
+setproctitle
+icecream
+matplotlib
+swanlab>=0.3.0

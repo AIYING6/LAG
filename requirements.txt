@@ -1,0 +1,7 @@
+# LAG simulation + tests (see docs/maintenance_runbook.md)
+numpy>=1.20,<3
+PyYAML>=5.4
+gymnasium>=0.28,<1
+jsbsim==1.1.6
+pymap3d>=2.9
+pytest>=7.0

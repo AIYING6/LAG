@@ -1,0 +1,11 @@
+{"ts": "2026-09-18T11:29:11.806535+00:00", "t": "session_start", "session_id": "46fb0d57-c433-416c-b80d-e17c5745614b", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "software_closed"}
+{"ts": "2026-09-18T11:29:12.341222+00:00", "t": "phase_change", "step": 2, "from": "takeoff", "to": "patrol"}
+{"ts": "2026-09-18T11:29:24.530274+00:00", "t": "tick", "step": 50, "phase": "patrol", "coverage": 0.39, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 5, "blue": 12}}
+{"ts": "2026-09-18T11:29:24.530274+00:00", "t": "adaptation_tick", "step": 50, "decision_mode": "software_closed", "gap_ratio": 0.61, "gap_cells": 61, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-09-18T11:29:36.140963+00:00", "t": "tick", "step": 100, "phase": "patrol", "coverage": 0.44, "identified": "1/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 5, "blue": 12}}
+{"ts": "2026-09-18T11:29:36.141966+00:00", "t": "adaptation_tick", "step": 100, "decision_mode": "software_closed", "gap_ratio": 0.56, "gap_cells": 56, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-09-18T11:29:47.822009+00:00", "t": "tick", "step": 150, "phase": "patrol", "coverage": 0.44, "identified": "1/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 5, "blue": 12}}
+{"ts": "2026-09-18T11:29:47.822009+00:00", "t": "adaptation_tick", "step": 150, "decision_mode": "software_closed", "gap_ratio": 0.56, "gap_cells": 56, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-09-18T11:30:00.424183+00:00", "t": "tick", "step": 200, "phase": "patrol", "coverage": 0.44, "identified": "1/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 5, "blue": 12}}
+{"ts": "2026-09-18T11:30:00.424183+00:00", "t": "adaptation_tick", "step": 200, "decision_mode": "software_closed", "gap_ratio": 0.56, "gap_cells": 56, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-09-18T11:30:00.685886+00:00", "t": "session_end", "session_id": "46fb0d57-c433-416c-b80d-e17c5745614b", "step_count": 201, "status": "running"}

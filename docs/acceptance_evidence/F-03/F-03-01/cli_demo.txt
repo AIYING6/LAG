@@ -1,0 +1,12 @@
+case_id=F-03-01
+scenario=3v3/NoWeapon/ClusterSearchUAV
+preset=search mode=open_loop
+phase=complete steps=400
+agents=5 fields=37
+coverage=1.000 threshold=0.85
+identify=2/2 tracked=0
+gap_cells=0 gap_ratio=0.000
+objectives_met=True step=250
+mission_complete=True step=251
+mission_success=True rtb_progress=0.000
+adaptation=0 pending=0 ok=True

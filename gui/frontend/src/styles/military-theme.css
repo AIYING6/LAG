@@ -1,0 +1,264 @@
+/* ===================================
+   异构无人机群仿真验证平台
+   军事主题样式
+   =================================== */
+
+:root {
+  /* === 深色军事主题颜色 === */
+  --military-bg-primary: #0a0e27;
+  --military-bg-secondary: #1a1f3a;
+  --military-bg-tertiary: #2a2f4a;
+  --military-bg-quaternary: #3a3f5a;
+  
+  /* === 强调色 === */
+  --accent-blue-bright: #60a5fa;
+  --accent-blue-glow: rgba(96, 165, 250, 0.3);
+  --accent-red-bright: #f87171;
+  --accent-red-glow: rgba(248, 113, 113, 0.3);
+  --accent-green-bright: #34d399;
+  --accent-green-glow: rgba(52, 211, 153, 0.3);
+  --accent-yellow-bright: #fbbf24;
+  --accent-yellow-glow: rgba(251, 191, 36, 0.3);
+  
+  /* === 阵营色 === */
+  --coalition-blue: #3b82f6;
+  --coalition-blue-dark: #1e40af;
+  --coalition-red: #ef4444;
+  --coalition-red-dark: #991b1b;
+  --coalition-neutral: #6b7280;
+  
+  /* === 发光效果 === */
+  --glow-blue: 0 0 10px rgba(59, 130, 246, 0.5);
+  --glow-red: 0 0 10px rgba(239, 68, 68, 0.5);
+  --glow-green: 0 0 10px rgba(16, 185, 129, 0.5);
+  --glow-yellow: 0 0 10px rgba(251, 191, 36, 0.5);
+  
+  /* === HUD元素 === */
+  --hud-border: 1px solid rgba(59, 130, 246, 0.3);
+  --hud-bg: rgba(10, 14, 39, 0.85);
+  --hud-backdrop: blur(10px);
+}
+
+/* === HUD风格面板 === */
+.hud-panel {
+  background: var(--hud-bg);
+  backdrop-filter: var(--hud-backdrop);
+  border: var(--hud-border);
+  box-shadow: var(--glow-blue);
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.hud-panel:hover {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.6);
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+.hud-panel-red {
+  border-color: rgba(239, 68, 68, 0.3);
+  box-shadow: var(--glow-red);
+}
+
+.hud-panel-red:hover {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.6);
+  border-color: rgba(239, 68, 68, 0.5);
+}
+
+.hud-panel-green {
+  border-color: rgba(16, 185, 129, 0.3);
+  box-shadow: var(--glow-green);
+}
+
+.hud-panel-green:hover {
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.6);
+  border-color: rgba(16, 185, 129, 0.5);
+}
+
+/* === 脉冲动画 === */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px currentColor;
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 20px currentColor;
+    opacity: 0.8;
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* === 警告闪烁 === */
+@keyframes warning-blink {
+  0%, 100% {
+    opacity: 1;
+    background-color: rgba(239, 68, 68, 0.2);
+  }
+  50% {
+    opacity: 0.5;
+    background-color: rgba(239, 68, 68, 0.5);
+  }
+}
+
+.warning-blink {
+  animation: warning-blink 1s ease-in-out infinite;
+}
+
+/* === 数字显示（等宽字体） === */
+.digital-display {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+}
+
+/* === 阵营标识 === */
+.coalition-blue-badge {
+  background: linear-gradient(135deg, var(--coalition-blue), var(--coalition-blue-dark));
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  box-shadow: var(--glow-blue);
+  text-transform: uppercase;
+}
+
+.coalition-red-badge {
+  background: linear-gradient(135deg, var(--coalition-red), var(--coalition-red-dark));
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  box-shadow: var(--glow-red);
+  text-transform: uppercase;
+}
+
+/* === 状态指示灯 === */
+.status-indicator {
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  position: relative;
+}
+
+.status-indicator::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  background: inherit;
+  opacity: 0.3;
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.status-active {
+  background: var(--accent-green-bright);
+  box-shadow: var(--glow-green);
+}
+
+.status-warning {
+  background: var(--accent-yellow-bright);
+  box-shadow: var(--glow-yellow);
+}
+
+.status-danger {
+  background: var(--accent-red-bright);
+  box-shadow: var(--glow-red);
+}
+
+.status-inactive {
+  background: var(--coalition-neutral);
+}
+
+/* === 进度条增强 === */
+.progress-bar {
+  position: relative;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 9999px;
+}
+
+.progress-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* === 数据卡片 === */
+.data-card {
+  background: var(--hud-bg);
+  backdrop-filter: var(--hud-backdrop);
+  border: var(--hud-border);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.data-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--glow-blue);
+}
+
+.data-card-value {
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--accent-blue-bright);
+  text-shadow: var(--glow-blue);
+}
+
+.data-card-label {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* === 响应式调整 === */
+@media (max-width: 768px) {
+  .hud-panel {
+    padding: 1rem;
+  }
+  
+  .data-card {
+    padding: 1rem;
+  }
+  
+  .data-card-value {
+    font-size: 1.5rem;
+  }
+}
+
+/* === 可访问性 === */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

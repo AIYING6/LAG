@@ -1,0 +1,10 @@
+case_id,scenario,preset,decision_mode,phase,steps,agents,field_count,adaptation_events,coverage,coverage_threshold,targets_tracked,targets_identified,targets_required,gap_cells,gap_ratio,objectives_met,objectives_met_step,mission_complete,mission_complete_step,mission_success,rtb_progress,pending_commands,ok
+F-03-01,3v3/NoWeapon/ClusterSearchUAV,search,open_loop,complete,400,5,37,0,1.0,0.85,0,2,2,0,0.0,True,250,True,251,True,0.0,0,True
+F-03-02,3v3/NoWeapon/ClusterSearchUAV,search,software_closed,complete,650,5,37,6,1.0,0.85,0,2,2,0,0.0,True,250,True,251,True,0.0,0,True
+F-03-03,3v3/NoWeapon/ClusterSearchUAV,search,human_in_loop,complete,400,5,37,6,1.0,0.85,0,2,2,0,0.0,True,250,True,251,True,0.0,0,True
+F-03-04,3v3/NoWeapon/CommandSelfplay,cluster_avoidance,open_loop,takeoff,10,6,32,0,0.0,0.85,0,0,0,0,0.0,False,,False,,False,0.0,0,True
+F-03-05,3v3/NoWeapon/CommandSelfplay,cluster_avoidance,software_closed,takeoff,10,6,32,0,0.0,0.85,0,0,0,0,0.0,False,,False,,False,0.0,0,True
+F-03-06,3v3/NoWeapon/CommandSelfplay,cluster_avoidance,human_in_loop,takeoff,10,6,32,0,0.0,0.85,0,0,0,0,0.0,False,,False,,False,0.0,0,True
+F-03-07,3v3/NoWeapon/CommandSelfplay,track_strike,open_loop,patrol,10,6,32,0,0.0,0.85,0,0,0,0,0.0,False,,False,,False,0.0,0,True
+F-03-08,3v3/NoWeapon/CommandSelfplay,track_strike,software_closed,patrol,10,6,32,0,0.0,0.85,0,0,0,0,0.0,False,,False,,False,0.0,0,True
+F-03-09,3v3/NoWeapon/CommandSelfplay,track_strike,human_in_loop,patrol,10,6,32,0,0.0,0.85,0,0,0,0,0.0,False,,False,,False,0.0,0,True

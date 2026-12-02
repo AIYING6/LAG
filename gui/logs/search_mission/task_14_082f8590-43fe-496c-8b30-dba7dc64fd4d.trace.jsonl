@@ -1,0 +1,4 @@
+{"ts": "2026-09-14T13:41:01.825363+00:00", "t": "session_start", "session_id": "082f8590-43fe-496c-8b30-dba7dc64fd4d", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "software_closed"}
+{"ts": "2026-09-14T13:41:02.326377+00:00", "t": "formation_split", "step": 1, "source": "red_a", "created": ["red_a", "red_b"], "reason": "search_gap_large"}
+{"ts": "2026-09-14T13:41:02.741650+00:00", "t": "phase_change", "step": 2, "from": "takeoff", "to": "patrol"}
+{"ts": "2026-09-14T13:41:08.317303+00:00", "t": "session_end", "session_id": "082f8590-43fe-496c-8b30-dba7dc64fd4d", "step_count": 12, "status": "running"}

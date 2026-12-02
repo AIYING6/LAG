@@ -1,0 +1,12 @@
+{"ts": "2026-09-20T14:51:14.254727+00:00", "t": "session_start", "session_id": "54cf6124-1f61-4a16-9f93-ff1f96ae0822", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "software_closed"}
+{"ts": "2026-09-20T14:51:14.862681+00:00", "t": "phase_change", "step": 2, "from": "takeoff", "to": "patrol"}
+{"ts": "2026-09-20T14:51:28.273482+00:00", "t": "tick", "step": 50, "phase": "patrol", "coverage": 0.44, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 6, "blue": 12}}
+{"ts": "2026-09-20T14:51:28.273482+00:00", "t": "adaptation_tick", "step": 50, "decision_mode": "software_closed", "gap_ratio": 0.56, "gap_cells": 56, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-09-20T14:51:42.297175+00:00", "t": "tick", "step": 100, "phase": "patrol", "coverage": 0.45, "identified": "0/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 6, "blue": 12}}
+{"ts": "2026-09-20T14:51:42.297175+00:00", "t": "adaptation_tick", "step": 100, "decision_mode": "software_closed", "gap_ratio": 0.55, "gap_cells": 55, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-09-20T14:51:56.311422+00:00", "t": "tick", "step": 150, "phase": "patrol", "coverage": 0.48, "identified": "1/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 6, "blue": 12}}
+{"ts": "2026-09-20T14:51:56.311422+00:00", "t": "adaptation_tick", "step": 150, "decision_mode": "software_closed", "gap_ratio": 0.52, "gap_cells": 52, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-09-20T14:52:08.687497+00:00", "t": "phase_change", "step": 195, "from": "patrol", "to": "rtb"}
+{"ts": "2026-09-20T14:52:09.972958+00:00", "t": "tick", "step": 200, "phase": "rtb", "coverage": 0.53, "identified": "1/12", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 6, "blue": 12}}
+{"ts": "2026-09-20T14:52:09.972958+00:00", "t": "adaptation_tick", "step": 200, "decision_mode": "software_closed", "gap_ratio": 0.47, "gap_cells": 47, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-09-20T14:52:12.656392+00:00", "t": "session_end", "session_id": "54cf6124-1f61-4a16-9f93-ff1f96ae0822", "step_count": 210, "status": "running"}

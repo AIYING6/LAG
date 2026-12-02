@@ -1,0 +1,6 @@
+{"ts": "2026-09-14T14:45:13.796518+00:00", "t": "session_start", "session_id": "15119532-408e-4820-baaa-f3d7ac3a4984", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "software_closed"}
+{"ts": "2026-09-14T14:45:14.329080+00:00", "t": "formation_split", "step": 1, "source": "red_a", "created": ["red_a", "red_b"], "reason": "search_gap_large"}
+{"ts": "2026-09-14T14:45:14.808271+00:00", "t": "phase_change", "step": 2, "from": "takeoff", "to": "patrol"}
+{"ts": "2026-09-14T14:45:39.412230+00:00", "t": "tick", "step": 50, "phase": "patrol", "coverage": 0.27, "identified": "4/11", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 11, "blue": 11}}
+{"ts": "2026-09-14T14:45:39.412230+00:00", "t": "adaptation_tick", "step": 50, "decision_mode": "software_closed", "gap_ratio": 0.73, "gap_cells": 73, "formation_splits": 1, "formation_merges": 0, "adaptation_events": 1}
+{"ts": "2026-09-14T14:45:54.066561+00:00", "t": "session_end", "session_id": "15119532-408e-4820-baaa-f3d7ac3a4984", "step_count": 81, "status": "running"}

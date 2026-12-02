@@ -1,0 +1,433 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-gray-50 text-gray-900;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code {
+    font-family: 'JetBrains Mono', source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+      monospace;
+  }
+
+  /* 优化滚动条 */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded-full hover:bg-gray-400 transition-colors;
+  }
+
+  /* 选中文本颜色 */
+  ::selection {
+    @apply bg-blue-500/30 text-blue-900;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* 现代化按钮样式 */
+  .btn-primary {
+    @apply bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 
+           text-white font-medium py-2.5 px-5 rounded-xl 
+           transition-all duration-300 
+           shadow-lg shadow-blue-500/25 hover:shadow-xl hover:shadow-blue-500/30
+           disabled:opacity-50 disabled:cursor-not-allowed disabled:shadow-none
+           hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-gray-700 font-medium py-2.5 px-5 rounded-xl 
+           border border-gray-200 hover:border-gray-300
+           transition-all duration-200 
+           shadow-sm hover:shadow-md;
+  }
+
+  .btn-ghost {
+    @apply hover:bg-gray-100 text-gray-600 hover:text-gray-900 font-medium py-2 px-4 rounded-xl 
+           transition-all duration-200;
+  }
+
+  /* 现代化输入框 */
+  .input-field {
+    @apply w-full px-4 py-3 
+           bg-gray-50/50 border border-gray-200 rounded-xl 
+           focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-300 focus:bg-white
+           transition-all duration-200
+           placeholder:text-gray-400;
+  }
+
+  /* 玻璃态卡片 */
+  .card {
+    @apply bg-white/80 backdrop-blur-xl rounded-2xl shadow-glass p-6 border border-white/50;
+  }
+
+  .card-glass {
+    @apply bg-white/70 backdrop-blur-xl rounded-2xl shadow-glass p-6 
+           border border-white/50 hover:shadow-glass-lg transition-shadow duration-300;
+  }
+
+  /* 悬浮卡片效果 */
+  .card-hover {
+    @apply transition-all duration-300 ease-out
+           hover:shadow-lg hover:-translate-y-1;
+  }
+
+  /* 渐变边框 */
+  .gradient-border {
+    position: relative;
+    background: white;
+    border-radius: 1rem;
+  }
+
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+  }
+
+  /* 闪光按钮效果 */
+  .btn-shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-shimmer::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s ease;
+  }
+
+  .btn-shimmer:hover::after {
+    left: 100%;
+  }
+
+  /* 标签页样式 */
+  .tab-active {
+    @apply bg-white text-blue-600 shadow-sm border-b-2 border-blue-500;
+  }
+
+  .tab-inactive {
+    @apply text-gray-500 hover:text-gray-700 hover:bg-gray-50;
+  }
+
+  /* 徽章样式 */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-blue {
+    @apply bg-blue-100 text-blue-700 border border-blue-200;
+  }
+
+  .badge-green {
+    @apply bg-green-100 text-green-700 border border-green-200;
+  }
+
+  .badge-red {
+    @apply bg-red-100 text-red-700 border border-red-200;
+  }
+
+  .badge-yellow {
+    @apply bg-yellow-100 text-yellow-700 border border-yellow-200;
+  }
+
+  .badge-purple {
+    @apply bg-purple-100 text-purple-700 border border-purple-200;
+  }
+}
+
+@layer utilities {
+  /* 文字渐变 */
+  .text-gradient {
+    @apply bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent;
+  }
+
+  .text-gradient-purple {
+    @apply bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent;
+  }
+
+  /* 阴影渐变 */
+  .shadow-gradient {
+    box-shadow: 0 4px 20px -2px rgba(59, 130, 246, 0.25);
+  }
+
+  /* 模糊背景 */
+  .blur-backdrop {
+    @apply backdrop-blur-xl bg-white/80;
+  }
+
+  /* 柔和的悬浮阴影 */
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg;
+  }
+
+  /* 脉冲边框动画 */
+  .pulse-border {
+    animation: pulse-border 2s ease-in-out infinite;
+  }
+
+  /* 骨架屏动画 */
+  .skeleton {
+    @apply bg-gradient-to-r from-gray-200 via-gray-100 to-gray-200 animate-shimmer;
+    background-size: 200% 100%;
+  }
+}
+
+/* 网格背景图案 */
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* 圆点背景图案 */
+.bg-dots-pattern {
+  background-image: radial-gradient(circle, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* 渐变背景 */
+.bg-gradient-mesh {
+  background: 
+    linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, transparent 50%),
+    linear-gradient(225deg, rgba(236, 72, 153, 0.1) 0%, transparent 50%),
+    linear-gradient(315deg, rgba(34, 211, 238, 0.1) 0%, transparent 50%);
+}
+
+/* 键盘焦点样式 */
+.focus-visible-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2;
+}
+
+/* 平滑过渡 */
+.transition-smooth {
+  @apply transition-all duration-300 ease-out;
+}
+
+/* 动画入场 */
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-enter {
+  animation: enter 0.2s ease-out;
+}
+
+/* 脉冲边框动画 */
+@keyframes pulse-border {
+  0%, 100% {
+    border-color: rgba(59, 130, 246, 0.5);
+  }
+  50% {
+    border-color: rgba(59, 130, 246, 1);
+  }
+}
+
+/* 进度条闪光动画 */
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* 确保 Leaflet 地图容器占满父元素，并收敛其内部层级，避免遮挡业务浮层 */
+.leaflet-container {
+  height: 100% !important;
+  background: #1a2332 !important;
+  z-index: 0;
+}
+
+/* Leaflet 实体标记动画：平滑移动/航向变化（避免“跳帧”感） */
+.leaflet-marker-icon.aircraft-marker,
+.leaflet-marker-icon.missile-marker {
+  background: transparent !important;
+  border: none !important;
+  transition: transform var(--bf-marker-ms, 120ms) linear, left var(--bf-marker-ms, 120ms) linear, top var(--bf-marker-ms, 120ms) linear;
+  will-change: transform, left, top;
+}
+
+/* 探测误差：轻量文字，少挡视野，显示在飞机上方 */
+.leaflet-marker-icon.detection-error-marker {
+  background: transparent !important;
+  border: none !important;
+  pointer-events: none !important;
+}
+
+.leaflet-tooltip.detection-error-tooltip {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0;
+  padding: 0 !important;
+  color: rgba(186, 230, 253, 0.95);
+  font: 600 9px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  white-space: nowrap;
+  box-shadow: none !important;
+  pointer-events: none;
+  text-shadow:
+    0 0 3px rgba(0, 0, 0, 0.9),
+    0 1px 2px rgba(0, 0, 0, 0.85),
+    0 -1px 1px rgba(0, 0, 0, 0.55);
+}
+
+.leaflet-tooltip.detection-error-tooltip::before {
+  display: none !important;
+}
+
+.aircraft-marker .bf-entity-rotator,
+.missile-marker .bf-entity-rotator {
+  transition: transform var(--bf-marker-ms, 120ms) linear;
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+
+/* 实时任务时序：任务块下方流动箭头指向当前阶段 */
+@keyframes gantt-flow-dash {
+  to {
+    stroke-dashoffset: -14;
+  }
+}
+
+.gantt-flow-arrow-active .gantt-flow-arrow-stem {
+  stroke-dasharray: 4 3;
+  animation: gantt-flow-dash 0.8s linear infinite;
+}
+
+.gantt-flow-arrow-active {
+  filter: drop-shadow(0 0 3px rgba(103, 232, 249, 0.6));
+}
+
+/* 2D 打击爆炸：闪光 + 双层冲击波 */
+.leaflet-marker-icon.bf-explosion-marker {
+  background: transparent !important;
+  border: none !important;
+  pointer-events: none !important;
+}
+
+.bf-explosion {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.bf-explosion-flash,
+.bf-explosion-shock,
+.bf-explosion-core {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  border-radius: 9999px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.bf-explosion-flash {
+  width: 28%;
+  height: 28%;
+  background: radial-gradient(circle, rgba(255, 244, 180, 0.95) 0%, rgba(255, 140, 40, 0.55) 45%, transparent 72%);
+  animation: bf-explosion-flash 1.6s ease-out forwards;
+}
+
+.bf-explosion-shock {
+  width: 18%;
+  height: 18%;
+  border: 2px solid rgba(255, 168, 64, 0.85);
+  box-shadow: 0 0 10px rgba(255, 120, 40, 0.35);
+  animation: bf-explosion-shock 1.6s ease-out forwards;
+}
+
+.bf-explosion-shock-delayed {
+  animation-delay: 0.12s;
+  border-color: rgba(255, 96, 32, 0.55);
+}
+
+.bf-explosion-core {
+  width: 14%;
+  height: 14%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(255, 170, 60, 0.7) 40%, rgba(80, 40, 20, 0.25) 70%, transparent 100%);
+  animation: bf-explosion-core 1.6s ease-out forwards;
+}
+
+@keyframes bf-explosion-flash {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.4);
+  }
+  35% {
+    opacity: 0.85;
+    transform: translate(-50%, -50%) scale(1.6);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.4);
+  }
+}
+
+@keyframes bf-explosion-shock {
+  0% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(0.35);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(5.5);
+  }
+}
+
+@keyframes bf-explosion-core {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.6);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.3);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+}

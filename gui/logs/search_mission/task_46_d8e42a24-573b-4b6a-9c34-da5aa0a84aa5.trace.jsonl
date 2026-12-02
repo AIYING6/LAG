@@ -1,0 +1,4 @@
+{"ts": "2026-08-16T14:11:16.695896+00:00", "t": "session_start", "session_id": "d8e42a24-573b-4b6a-9c34-da5aa0a84aa5", "scenario": "5v5/NoWeapon/ClusterStrike_Human", "preset": "track_strike", "decision_mode": "human_in_loop"}
+{"ts": "2026-08-16T14:11:22.146008+00:00", "t": "tick", "step": 50, "phase": "patrol", "coverage": 0.0, "identified": "0/1", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 3, "blue": 2}}
+{"ts": "2026-08-16T14:11:22.146008+00:00", "t": "adaptation_tick", "step": 50, "decision_mode": "human_in_loop", "gap_ratio": 0.0, "gap_cells": 0, "formation_splits": 0, "formation_merges": 0, "adaptation_events": 0}
+{"ts": "2026-08-16T14:12:17.312934+00:00", "t": "session_end", "session_id": "d8e42a24-573b-4b6a-9c34-da5aa0a84aa5", "step_count": 59, "status": "paused"}

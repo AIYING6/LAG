@@ -1,0 +1,2 @@
+{"ts": "2026-08-02T04:03:19.862104+00:00", "t": "session_start", "session_id": "1b000c70-eac9-4769-8b9c-4a975611ba7d", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "human_in_loop"}
+{"ts": "2026-08-02T04:03:23.894826+00:00", "t": "session_end", "session_id": "1b000c70-eac9-4769-8b9c-4a975611ba7d", "step_count": 22, "status": "running"}

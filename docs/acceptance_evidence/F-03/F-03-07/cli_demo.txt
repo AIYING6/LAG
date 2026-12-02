@@ -1,0 +1,14 @@
+case_id=F-03-07
+scenario=3v3/NoWeapon/ClusterSearchUAV
+preset=track_strike mode=open_loop
+phase=rtb steps=200
+agents=5 fields=47
+coverage=0.000 threshold=0.85
+identify=2/1 tracked=0
+bda_destroyed=2 alive=0 bda_complete=True
+phases_seen=detect,engage,patrol,rtb
+gap_cells=0 gap_ratio=0.000
+objectives_met=True step=109
+mission_complete=False step=None
+mission_success=False rtb_progress=0.000
+adaptation=0 replan=0 pending=0 max_pending=0 engage_pending=False restrike_pending=False assignments_frozen=True ok=True

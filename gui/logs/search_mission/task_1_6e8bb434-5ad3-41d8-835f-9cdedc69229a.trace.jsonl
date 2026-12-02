@@ -1,0 +1,2 @@
+{"ts": "2026-08-02T04:08:26.448927+00:00", "t": "session_start", "session_id": "6e8bb434-5ad3-41d8-835f-9cdedc69229a", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "software_closed"}
+{"ts": "2026-08-02T04:08:26.515778+00:00", "t": "formation_split", "step": 1, "source": "red_a", "created": ["red_a", "red_b"], "reason": "search_gap_large"}

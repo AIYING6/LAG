@@ -1,0 +1,15 @@
+{"ts": "2026-09-15T05:32:21.921784+00:00", "t": "session_start", "session_id": "70f56e6a-0e20-4110-91cc-7d41082139ef", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "software_closed"}
+{"ts": "2026-09-15T05:32:22.335420+00:00", "t": "formation_split", "step": 1, "source": "red_a", "created": ["red_a", "red_b"], "reason": "search_gap_large"}
+{"ts": "2026-09-15T05:32:23.117007+00:00", "t": "phase_change", "step": 3, "from": "takeoff", "to": "patrol"}
+{"ts": "2026-09-15T05:32:31.766746+00:00", "t": "formation_split", "step": 21, "source": "red_a", "created": ["red_a", "red_c"], "reason": "search_gap_large"}
+{"ts": "2026-09-15T05:32:31.770748+00:00", "t": "adaptation_event", "step": 21, "metric": "formation_splits", "from": 1, "to": 2}
+{"ts": "2026-09-15T05:32:31.770748+00:00", "t": "adaptation_event", "step": 21, "metric": "adaptation_events", "from": 1, "to": 2}
+{"ts": "2026-09-15T05:32:39.730764+00:00", "t": "formation_split", "step": 41, "source": "red_b", "created": ["red_b", "red_d"], "reason": "search_gap_large"}
+{"ts": "2026-09-15T05:32:39.730764+00:00", "t": "adaptation_event", "step": 41, "metric": "formation_splits", "from": 2, "to": 3}
+{"ts": "2026-09-15T05:32:39.730764+00:00", "t": "adaptation_event", "step": 41, "metric": "adaptation_events", "from": 2, "to": 3}
+{"ts": "2026-09-15T05:32:43.241584+00:00", "t": "tick", "step": 50, "phase": "patrol", "coverage": 0.24, "identified": "4/11", "objectives_met": false, "mission_complete": false, "rtb_progress": 0.0, "alive": {"red": 11, "blue": 11}}
+{"ts": "2026-09-15T05:32:43.242583+00:00", "t": "adaptation_tick", "step": 50, "decision_mode": "software_closed", "gap_ratio": 0.76, "gap_cells": 76, "formation_splits": 3, "formation_merges": 0, "adaptation_events": 3}
+{"ts": "2026-09-15T05:32:47.820933+00:00", "t": "formation_split", "step": 61, "source": "red_a", "created": ["red_a", "red_e"], "reason": "search_gap_large"}
+{"ts": "2026-09-15T05:32:47.820933+00:00", "t": "adaptation_event", "step": 61, "metric": "formation_splits", "from": 3, "to": 4}
+{"ts": "2026-09-15T05:32:47.820933+00:00", "t": "adaptation_event", "step": 61, "metric": "adaptation_events", "from": 3, "to": 4}
+{"ts": "2026-09-15T05:32:56.044626+00:00", "t": "session_end", "session_id": "70f56e6a-0e20-4110-91cc-7d41082139ef", "step_count": 80, "status": "running"}

@@ -1,0 +1,12 @@
+case_id=F-03-06
+scenario=3v3/NoWeapon/ClusterSearchUAV
+preset=cluster_avoidance mode=human_in_loop
+phase=patrol steps=40
+agents=3 fields=39
+coverage=0.000 threshold=0.85
+identify=0/0 tracked=0
+gap_cells=0 gap_ratio=0.000
+objectives_met=False step=None
+mission_complete=False step=None
+mission_success=False rtb_progress=0.000
+adaptation=0 replan=0 pending=0 ok=True

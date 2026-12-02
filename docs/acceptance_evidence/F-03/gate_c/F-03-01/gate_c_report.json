@@ -1,0 +1,28 @@
+{
+  "case_id": "F-03-01",
+  "mode": "open_loop",
+  "steps": 400,
+  "field_count": 37,
+  "phase": "complete",
+  "coverage": 1.0,
+  "trace_path": "D:\\Code\\RL\\LAG-master\\gui\\logs\\search_mission\\8b62ecbf-9d80-4a0a-b97d-951c418289f7.trace.jsonl",
+  "trace_events": [
+    "session_start",
+    "phase_change",
+    "tick",
+    "tick",
+    "tick",
+    "tick",
+    "tick",
+    "phase_change",
+    "objectives_met",
+    "phase_change",
+    "mission_complete",
+    "tick",
+    "tick",
+    "tick",
+    "session_end"
+  ],
+  "errors": [],
+  "ok": true
+}

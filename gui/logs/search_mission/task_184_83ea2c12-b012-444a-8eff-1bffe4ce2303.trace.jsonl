@@ -1,0 +1,3 @@
+{"ts": "2026-10-24T02:33:01.240369+00:00", "t": "session_start", "session_id": "83ea2c12-b012-444a-8eff-1bffe4ce2303", "scenario": "3v3/NoWeapon/ClusterSearchUAV", "preset": "search", "decision_mode": "software_closed"}
+{"ts": "2026-10-24T02:33:03.447120+00:00", "t": "phase_change", "step": 2, "from": "takeoff", "to": "patrol"}
+{"ts": "2026-10-24T02:33:14.113110+00:00", "t": "session_end", "session_id": "83ea2c12-b012-444a-8eff-1bffe4ce2303", "step_count": 10, "status": "running"}

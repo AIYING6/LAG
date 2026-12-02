@@ -1,0 +1,2 @@
+{"ts": "2026-08-16T14:13:17.253308+00:00", "t": "session_start", "session_id": "722b2830-9246-4abb-aa0f-6279eb8f5a31", "scenario": "5v5/NoWeapon/ClusterStrike_Closed", "preset": "track_strike", "decision_mode": "software_closed"}
+{"ts": "2026-08-16T14:13:17.380576+00:00", "t": "session_end", "session_id": "722b2830-9246-4abb-aa0f-6279eb8f5a31", "step_count": 3, "status": "running"}
